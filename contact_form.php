@@ -4,7 +4,7 @@ Plugin Name: Contact Form Plugin
 Plugin URI:  http://bestwebsoft.com/plugin/
 Description: Plugin for Contact Form.
 Author: BestWebSoft
-Version: 3.07
+Version: 3.08
 Author URI: http://bestwebsoft.com/
 License: GPLv2 or later
 */
@@ -386,7 +386,7 @@ if( ! function_exists( 'cntctfrm_display_form' ) ) {
 			}
 				
 			$content .= '<div style="text-align: left; padding-top: 8px;">
-					<input type="hidden" value="send" name="cntctfrm_contact_action"><input type="hidden" value="Version: 3.07">
+					<input type="hidden" value="send" name="cntctfrm_contact_action"><input type="hidden" value="Version: 3.08">
 					<input type="submit" value="'. __( "Submit", 'contact_form' ). '" style="cursor: pointer; margin: 0pt; text-align: center;margin-bottom:10px;"> 
 				</div>
 				</form>';
@@ -603,9 +603,9 @@ if( ! function_exists( 'cntctfrm_send_mail' ) ) {
 				// Mail it
 			}
 			if( $_REQUEST['cntctfrm_contact_send_copy'] == 1 )
-				@mail($_REQUEST['cntctfrm_contact_email'], stripslashes($subject), stripslashes($message), $headers);
+				wp_mail($_REQUEST['cntctfrm_contact_email'], stripslashes($subject), stripslashes($message), $headers);
 
-			return @mail($to, stripslashes($subject), stripslashes($message), $headers);
+			return wp_mail($to, stripslashes($subject), stripslashes($message), $headers);
 		}
 		return false;
 	}
