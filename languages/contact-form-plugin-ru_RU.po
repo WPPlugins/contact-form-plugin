@@ -1,0 +1,1520 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Contact Form\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-04-23 13:29+0300\n"
+"PO-Revision-Date: 2025-04-23 13:29+0300\n"
+"Last-Translator: plugin@bestwebsoft.com <plugin@bestwebsoft.com>\n"
+"Language-Team: bestwebsoft.com <plugin@bestwebsoft.com>\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"X-Generator: Poedit 3.5\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;esc_html__;esc_html_e\n"
+"X-Poedit-Basepath: ..\n"
+"X-Textdomain-Support: yes\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: bws_menu\n"
+
+# @ contact_form
+#: contact_form.php:43 contact_form.php:52 contact_form.php:924
+#: includes/class-cntctfrm-settings.php:488
+msgid "Contact Form Settings"
+msgstr "Настройки Contact Form"
+
+# @ contact_form
+#: contact_form.php:53 contact_form.php:2187 contact_form.php:2207
+#: includes/class-cntctfrm-settings.php:30
+msgid "Settings"
+msgstr "Настройки"
+
+#: contact_form.php:76
+msgid "Upgrade to Pro"
+msgstr "Обновиться до Pro"
+
+# @ contact_form
+#: contact_form.php:573 contact_form.php:1908 contact_form.php:1963
+#: includes/class-cntctfrm-settings.php:647
+#: includes/class-cntctfrm-settings.php:747
+#: includes/class-cntctfrm-settings.php:1374
+#: includes/class-cntctfrm-settings.php:1420
+#: includes/class-cntctfrm-settings.php:1684
+msgid "Name"
+msgstr "Имя"
+
+# @ contact_form
+#: contact_form.php:574 contact_form.php:1915 contact_form.php:1969
+#: includes/class-cntctfrm-settings.php:805
+#: includes/class-cntctfrm-settings.php:1375
+#: includes/class-cntctfrm-settings.php:1421
+#: includes/class-cntctfrm-settings.php:1689
+msgid "Address"
+msgstr "Адрес"
+
+# @ contact_form
+#: contact_form.php:575 includes/class-cntctfrm-settings.php:832
+#: includes/class-cntctfrm-settings.php:1376
+#: includes/class-cntctfrm-settings.php:1422
+msgid "Email Address"
+msgstr "Email адрес"
+
+# @ contact_form
+#: contact_form.php:576 includes/class-cntctfrm-settings.php:858
+#: includes/class-cntctfrm-settings.php:1377
+#: includes/class-cntctfrm-settings.php:1423
+msgid "Phone number"
+msgstr "Телефон"
+
+# @ contact_form
+#: contact_form.php:577 contact_form.php:1926 contact_form.php:1978
+#: includes/class-cntctfrm-settings.php:886
+#: includes/class-cntctfrm-settings.php:1378
+#: includes/class-cntctfrm-settings.php:1424
+#: includes/class-cntctfrm-settings.php:1704
+msgid "Subject"
+msgstr "Тема"
+
+# @ contact_form
+#: contact_form.php:578 contact_form.php:1931 contact_form.php:1982
+#: includes/class-cntctfrm-settings.php:930
+#: includes/class-cntctfrm-settings.php:1379
+#: includes/class-cntctfrm-settings.php:1425
+#: includes/class-cntctfrm-settings.php:1708
+msgid "Message"
+msgstr "Сообщение"
+
+# @ contact_form
+#: contact_form.php:579 includes/class-cntctfrm-settings.php:1380
+#: includes/class-cntctfrm-settings.php:1426
+#: includes/class-cntctfrm-settings.php:1713
+msgid "Attachment"
+msgstr "Прикрепить файл"
+
+# @ contact_form
+#: contact_form.php:580
+msgid ""
+"Supported file types: HTML, TXT, CSS, GIF, PNG, JPEG, JPG, TIFF, BMP, AI, "
+"EPS, PS, CSV, RTF, PDF, DOC, DOCX, XLS, XLSX, ZIP, RAR, WAV, MP3, PPT."
+msgstr ""
+"Поддерживаемые типы файлов: HTML, TXT, CSS, GIF, PNG, JPEG, JPG, TIFF, BMP, "
+"AI, EPS, PS, CSV, RTF, PDF, DOC, DOCX, XLS, XLSX, ZIP, RAR, WAV, MP3, PPT."
+
+#: contact_form.php:581 contact_form.php:1944 contact_form.php:1993
+#: includes/class-cntctfrm-settings.php:382
+#: includes/class-cntctfrm-settings.php:1017
+#: includes/class-cntctfrm-settings.php:1382
+#: includes/class-cntctfrm-settings.php:1428
+msgid "Dropdown"
+msgstr "Выпадающий список"
+
+#: contact_form.php:582 includes/class-cntctfrm-settings.php:1384
+#: includes/class-cntctfrm-settings.php:1430
+msgid "I consent to having this site collect my personal data."
+msgstr "Я разрешаю этому сайту собирать мои личные данные."
+
+# @ contact_form
+#: contact_form.php:583 contact_form.php:2303
+#: includes/class-cntctfrm-settings.php:1385
+#: includes/class-cntctfrm-settings.php:1431
+msgid "Learn more"
+msgstr "Подробнее"
+
+# @ contact_form
+#: contact_form.php:584 includes/class-cntctfrm-settings.php:1386
+#: includes/class-cntctfrm-settings.php:1432
+msgid "Submit"
+msgstr "Отправить"
+
+# @ contact_form
+#: contact_form.php:585
+msgid "Your name is required."
+msgstr "Поле Имя - это обязательное поле для заполнения."
+
+# @ contact_form
+#: contact_form.php:586
+msgid "Address is required."
+msgstr "Поле Адрес - это обязательное поле для заполнения."
+
+# @ contact_form
+#: contact_form.php:587
+msgid "A valid email address is required."
+msgstr "Укажите корректный email - адрес."
+
+# @ contact_form
+#: contact_form.php:588
+msgid "Phone number is required."
+msgstr "Поле Телефон - это обязательное поле для заполнения."
+
+# @ contact_form
+#: contact_form.php:589
+msgid "Subject is required."
+msgstr "Поле Тема -  это обязательное поле для заполнения."
+
+# @ contact_form
+#: contact_form.php:590
+msgid "Message text is required."
+msgstr "Поле Сообщение - это обязательное поле для заполнения."
+
+# @ contact_form
+#: contact_form.php:591
+msgid "Message length does not meet requirements."
+msgstr "Длина сообщения не соответствует требованиям."
+
+# @ contact_form
+#: contact_form.php:592
+msgid "File format is not valid."
+msgstr "Прикрепленный тип файла не поддерживается."
+
+# @ contact_form
+#: contact_form.php:593
+msgid "File upload error."
+msgstr "Ошибка при загрузке файла."
+
+# @ contact_form
+#: contact_form.php:594
+msgid "The file could not be uploaded."
+msgstr "Невозможно загрузить файл."
+
+# @ contact_form
+#: contact_form.php:595
+msgid "This file is too large."
+msgstr "Размер файла слишком большой."
+
+# @ contact_form
+#: contact_form.php:596
+msgid "Please fill out the CAPTCHA."
+msgstr "Пожалуйста, заполните CAPTCHA."
+
+# @ contact_form
+#: contact_form.php:597
+msgid "This field is required."
+msgstr "Это поле обязательно к заполнению."
+
+# @ contact_form
+#: contact_form.php:598
+msgid "Please make corrections below and try again."
+msgstr ""
+"Пожалуйста, сделайте исправления в отмеченных полях ниже и повторите попытку."
+
+# @ contact_form
+#: contact_form.php:599 includes/class-cntctfrm-settings.php:351
+msgid "Send me copy."
+msgstr "Пришлите мне копию."
+
+# @ contact_form
+#: contact_form.php:601
+msgid "Thank you for contacting us."
+msgstr "Спасибо, что связались с нами."
+
+#: contact_form.php:943
+#, php-format
+msgid ""
+"%1$sNote:%2$s The contact form is not protected from spam and bots. Use %3$s "
+"Captcha by BestWebSoft plugin %5$s or %4$s reCaptcha by BestWebSoft plugin "
+"%5$s to protect your contact form."
+msgstr ""
+"%1$sПримечание:%2$s Контактная форма не защищена от спама и ботов. "
+"Используйте %3$s Captcha от BestWebSoft plugin %5$s или %4$s reCaptcha от "
+"BestWebSoft plugin %5$s для защиты контактной формы."
+
+#: contact_form.php:952
+msgid "NEW_FORM"
+msgstr "НОВАЯ_ФОРМА"
+
+# @ contact_form
+#: contact_form.php:953
+msgid ""
+"If you want to create multiple contact forms, please install the Contact "
+"Form Multi plugin."
+msgstr ""
+"Если вы хотите создать несколько разных контактных форм, пожалуйста, "
+"установите плагин  Contact Form Multi."
+
+#: contact_form.php:958
+msgid ""
+"Contact Form plugin doesn't support your current version of Contact Form "
+"Multi plugin. Please update Contact Form Multi plugin to version 1.2.6 or "
+"higher."
+msgstr ""
+"Плагин Contact Form не поддерживает вашу текущую версию плагина Contact Form "
+"Multi. Пожалуйста, обновите плагин Contact Form Multi до версии 1.2.6 или "
+"выше."
+
+# @ contact_form
+#: contact_form.php:1073
+msgid "Sorry, email message could not be delivered."
+msgstr "Извините, ваш email не может быть отправлен."
+
+#: contact_form.php:1111 contact_form.php:1167
+msgid ""
+"Please enter only letters at least 3 characters, words seperated by spaces"
+msgstr ""
+"Пожалуйста, вводите только буквы не менее 3 символов, слова, разделенные "
+"пробелами"
+
+#: contact_form.php:1125
+msgid ""
+"Please enter only letters and numbers at least 3 characters, words seperated "
+"by spaces"
+msgstr ""
+"Пожалуйста, вводите только буквы и цифры не менее 3 символов, слова "
+"разделяйте пробелами"
+
+#: contact_form.php:1153
+msgid "Please enter only numbers at least 6 characters"
+msgstr "Пожалуйста, введите только цифры не менее 6 символов"
+
+#: contact_form.php:1525
+#, php-format
+msgid "between %1$d and %2$d characters"
+msgstr "между %1$d и %2$d символами"
+
+#: contact_form.php:1532 includes/class-cntctfrm-settings.php:2022
+#, php-format
+msgid "more than %1$d characters"
+msgstr "более %1$d символов"
+
+#: contact_form.php:1538 includes/class-cntctfrm-settings.php:2027
+#, php-format
+msgid "less than %1$d characters"
+msgstr "менее %1$d символов"
+
+# @ contact_form
+#: contact_form.php:1860 contact_form.php:1862
+msgid "Sent from (ip address)"
+msgstr "Отправлено от (IP адрес)"
+
+# @ contact_form
+#: contact_form.php:1867 contact_form.php:1869
+#: includes/class-cntctfrm-settings.php:1326
+msgid "Date/Time"
+msgstr "Дата/Время"
+
+# @ contact_form
+#: contact_form.php:1874 contact_form.php:1876
+#: includes/class-cntctfrm-settings.php:1327
+msgid "Sent from (referer)"
+msgstr "Отправлено от (referer)"
+
+# @ contact_form
+#: contact_form.php:1881 contact_form.php:1883
+#: includes/class-cntctfrm-settings.php:1328
+msgid "Using (user agent)"
+msgstr "Используя (user agent)"
+
+# @ contact_form
+#: contact_form.php:1894
+msgid "Contact from"
+msgstr "Контакт из"
+
+# @ contact_form
+#: contact_form.php:1899 contact_form.php:1956
+msgid "Site"
+msgstr "Сайт"
+
+# @ contact_form
+#: contact_form.php:1921 contact_form.php:1974
+#: includes/class-cntctfrm-settings.php:671
+msgid "Email"
+msgstr "Email"
+
+# @ contact_form
+#: contact_form.php:1937 contact_form.php:1987
+#: includes/class-cntctfrm-settings.php:1699
+msgid "Phone Number"
+msgstr "Телефон"
+
+# @ contact_form
+#: contact_form.php:2102
+msgid ""
+"If you can see this MIME, it means that the MIME type is not supported by "
+"your email client!"
+msgstr ""
+"Если вы можете видеть этот MIME значит ваш почтовый клиент не поддерживает "
+"MIME тип!"
+
+# @ contact_form
+#: contact_form.php:2209
+msgid "FAQ"
+msgstr "FAQ"
+
+# @ contact_form
+#: contact_form.php:2210
+msgid "Support"
+msgstr "Поддержка"
+
+# @ contact_form
+#: contact_form.php:2274
+msgid "Are you sure that you want to delete this language data?"
+msgstr "Вы действительно хотите удалить данные для этого языка?"
+
+# @ contact_form
+#: contact_form.php:2298
+msgid "Add multiple forms"
+msgstr "Добавить несколько форм"
+
+#: contact_form.php:2298
+msgid ""
+"Install Contact Form Multi plugin to create unlimited number of contact "
+"forms."
+msgstr ""
+"Установить плагин Contact Form Multi для создания неограниченного количества "
+"контактных форм."
+
+#: contact_form.php:2307 includes/class-cntctfrm-settings.php:537
+#: includes/class-cntctfrm-settings.php:1048
+#: includes/class-cntctfrm-settings.php:1282
+#: includes/class-cntctfrm-settings.php:1612
+msgid "Close"
+msgstr "Закрыть"
+
+#: contact_form.php:2374
+msgid "Error"
+msgstr "Ошибка"
+
+#: contact_form.php:2374 contact_form.php:2376
+msgid "Illegal language code"
+msgstr "Нелегальный языковой код"
+
+# @ contact_form
+#: contact_form.php:2408 contact_form.php:2410
+#: includes/class-cntctfrm-settings.php:1403
+#: includes/class-cntctfrm-settings.php:1405
+#: includes/class-cntctfrm-settings.php:1449
+#: includes/class-cntctfrm-settings.php:1451
+#: includes/class-cntctfrm-settings.php:1489
+#: includes/class-cntctfrm-settings.php:1491
+#: includes/class-cntctfrm-settings.php:1506
+#: includes/class-cntctfrm-settings.php:1508
+msgid "Use shortcode"
+msgstr "Используйте шорткод"
+
+# @ contact_form
+#: contact_form.php:2408 contact_form.php:2410
+#: includes/class-cntctfrm-settings.php:1403
+#: includes/class-cntctfrm-settings.php:1405
+#: includes/class-cntctfrm-settings.php:1449
+#: includes/class-cntctfrm-settings.php:1451
+#: includes/class-cntctfrm-settings.php:1489
+#: includes/class-cntctfrm-settings.php:1491
+#: includes/class-cntctfrm-settings.php:1506
+#: includes/class-cntctfrm-settings.php:1508
+msgid "for this language"
+msgstr "для данного языка"
+
+# @ contact_form
+#: contact_form.php:2553
+msgid "Test your contact form"
+msgstr "Протестируйте свою контактную форму"
+
+#: contact_form.php:2553
+msgid ""
+"Ensure your contact form are correctly configured. Check your settings now!"
+msgstr ""
+"Убедитесь, что ваша контактная форма правильно настроена. Проверьте свои "
+"настройки прямо сейчас!"
+
+#: contact_form.php:2602
+msgid "Close notice"
+msgstr "Закрыть"
+
+# @ contact_form
+#: contact_form.php:2607
+msgid "allows to store your messages to the database."
+msgstr "позволяет хранить ваши сообщения в базе данных."
+
+# @ contact_form
+#: contact_form.php:2608
+msgid "Manage messages that have been sent from your website."
+msgstr "Управление сообщениями, которые были отправлены с вашего сайта."
+
+# @ contact_form
+#: contact_form.php:2611
+msgid "Learn More"
+msgstr "Подробнее"
+
+# @ contact_form
+#: contact_form.php:2681
+msgid "Contact form"
+msgstr "Контактная форма"
+
+# @ contact_form
+#: contact_form.php:2696 contact_form.php:2708
+msgid "Language"
+msgstr "Язык"
+
+#: includes/class-cntctfrm-settings.php:31
+#: includes/class-cntctfrm-settings.php:619
+msgid "Additional Settings"
+msgstr "Дополнительные настройки"
+
+#: includes/class-cntctfrm-settings.php:32
+#: includes/class-cntctfrm-settings.php:1534
+msgid "Appearance"
+msgstr "Отображение"
+
+#: includes/class-cntctfrm-settings.php:33
+msgid "Misc"
+msgstr "Разное"
+
+#: includes/class-cntctfrm-settings.php:34
+msgid "Custom Code"
+msgstr "Пользовательский код"
+
+#: includes/class-cntctfrm-settings.php:35
+msgid "License Key"
+msgstr "Лицензионный ключ"
+
+#: includes/class-cntctfrm-settings.php:111
+msgid "Please enable JavaScript in your browser."
+msgstr "Пожалуйста, включите JavaScript в вашем браузере."
+
+#: includes/class-cntctfrm-settings.php:113
+#, php-format
+msgid ""
+"Contact Form plugin requires PHP %s or higher. Please contact your hosting "
+"provider to upgrade PHP version."
+msgstr ""
+"Для плагина Contact Form требуется PHP %s или выше. Пожалуйста, свяжитесь с "
+"вашим хостинг-провайдером, чтобы обновить версию PHP."
+
+#: includes/class-cntctfrm-settings.php:143
+msgid "Sorry, your nonce did not verify."
+msgstr "Извините, ваш одноразовый код не верифицирован."
+
+#: includes/class-cntctfrm-settings.php:211
+msgid "Min / Max symbols in the message cannot be empty."
+msgstr "Символы Min / Max в сообщении не могут быть пустыми."
+
+#: includes/class-cntctfrm-settings.php:410
+msgid ""
+"Email 'FROM' field option was changed, which may cause email messages being "
+"moved to the spam folder or email delivery failures."
+msgstr ""
+"Настройка для поля email \"От\" была изменена, что может приводить к тому, "
+"что письма будут попадать в спам или не будут доставлены."
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:420
+msgid ""
+"If the 'Redirect to page' option is selected then the URL field should be in "
+"the following format"
+msgstr ""
+"Если опция 'Перейти на страницу' выбрана, то URL поле должно быть заполнено "
+"в следующем формате"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:425
+msgid "Such user does not exist."
+msgstr "Данный пользователь не найден."
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:434
+msgid ""
+"Please enter a valid email address in the 'Use this email address' field."
+msgstr "Пожалуйста, введите корректный email в поле 'Использовать этот email'."
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:442
+msgid "Please enter a valid email address in the 'FROM' field."
+msgstr "Пожалуйста, введите корректный email для поля \"От\"."
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:463
+msgid "Settings saved."
+msgstr "Настройки сохранены."
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:465
+msgid "Settings are not saved."
+msgstr "Настройки не сохранены."
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:492
+msgid ""
+"If you leave the fields empty, the messages will be sent to the email "
+"address specified during registration."
+msgstr ""
+"Если информация в полях ниже отсутствует, сообщения будут отправлены на "
+"email, который был указан при регистрации сайта."
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:495
+msgid "The user's email address"
+msgstr "Email пользователя сайта"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:500
+msgid "Select a username"
+msgstr "Выберите имя пользователя"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:519
+msgid ""
+"Select a username of the person who should get the messages from the contact "
+"form."
+msgstr ""
+"Укажите логин пользователя, который будет получать сообщения контактной "
+"формы."
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:524
+msgid "Use this email address"
+msgstr "Использовать этот email"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:529
+msgid ""
+"Enter multiple email addresses separated by comma for receiving messages."
+msgstr ""
+"Введите несколько адресов электронной почты через запятую для получения "
+"сообщений."
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:541
+msgid "Add department selectbox to the contact form"
+msgstr "Добавить выбор отдела в контактную форму"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:554
+msgid "Save emails to the database"
+msgstr "Сохранять email в базу данных"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:567
+#: includes/class-cntctfrm-settings.php:587
+#: includes/class-cntctfrm-settings.php:596
+msgid "Using"
+msgstr "Используя"
+
+#: includes/class-cntctfrm-settings.php:573
+#: includes/class-cntctfrm-settings.php:1151
+#: includes/class-cntctfrm-settings.php:1206
+#: includes/class-cntctfrm-settings.php:1251
+msgid "Please activate the appropriate option on"
+msgstr "Пожалуйста, активируйте соответствующую опцию на странице настроек"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:578
+#: includes/class-cntctfrm-settings.php:1156
+#: includes/class-cntctfrm-settings.php:1211
+#: includes/class-cntctfrm-settings.php:1256
+msgid "settings page"
+msgstr "страница настройки"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:588
+#: includes/class-cntctfrm-settings.php:1168
+#: includes/class-cntctfrm-settings.php:1223
+#: includes/class-cntctfrm-settings.php:1267
+msgid "Activate"
+msgstr "Активировать"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:597
+#: includes/class-cntctfrm-settings.php:1180
+#: includes/class-cntctfrm-settings.php:1231
+#: includes/class-cntctfrm-settings.php:1274
+msgid "Download"
+msgstr "Скачать"
+
+#: includes/class-cntctfrm-settings.php:624
+msgid "Sending method"
+msgstr "Метод отправки"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:629
+msgid "Wp-mail"
+msgstr "Wp-mail"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:630
+msgid "You can use the WordPress wp_mail function for mailing"
+msgstr "Для рассылки можно использовать функцию WordPress wp_mail"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:635
+msgid "Mail"
+msgstr "Mail"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:636
+msgid "You can use the PHP mail function for mailing"
+msgstr "Для отправки почты вы можете использовать PHP функцию mail"
+
+#: includes/class-cntctfrm-settings.php:642
+msgid "'FROM' field"
+msgstr "Поле \"От\""
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:658
+msgid "User name"
+msgstr "Имя пользователя"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:660
+msgid ""
+"The name of the user who fills the form will be used in the field 'From'."
+msgstr ""
+"В поле \"От\" в письме будет использоваться имя того пользователя, который "
+"заполняет форму."
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:682
+msgid "User email"
+msgstr "Email пользователя"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:684
+msgid ""
+"The email address of the user who fills the form will be used in the field "
+"'From'."
+msgstr ""
+"В поле \"От\" в письме будет использоваться email того пользователя, который "
+"заполняет форму."
+
+#: includes/class-cntctfrm-settings.php:693
+msgid ""
+"If this option is changed, email messages may be moved to the spam folder or "
+"email delivery failures may occur."
+msgstr ""
+"Если эта настройка будет изменена, то это может приводить к тому, что письма "
+"будут попадать в спам или не будут доставлены."
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:702
+msgid "Required symbol"
+msgstr "Символ, отображающий обязательное поле"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:712
+msgid "Fields"
+msgstr "Поля"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:713
+#: includes/class-cntctfrm-settings.php:735
+#: includes/class-cntctfrm-settings.php:750
+#: includes/class-cntctfrm-settings.php:785
+#: includes/class-cntctfrm-settings.php:808
+#: includes/class-cntctfrm-settings.php:835
+#: includes/class-cntctfrm-settings.php:861
+#: includes/class-cntctfrm-settings.php:892
+#: includes/class-cntctfrm-settings.php:936
+#: includes/class-cntctfrm-settings.php:982
+#: includes/class-cntctfrm-settings.php:1056
+msgid "Used"
+msgstr "Используется"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:714
+#: includes/class-cntctfrm-settings.php:739
+#: includes/class-cntctfrm-settings.php:754
+#: includes/class-cntctfrm-settings.php:789
+#: includes/class-cntctfrm-settings.php:812
+#: includes/class-cntctfrm-settings.php:839
+#: includes/class-cntctfrm-settings.php:865
+#: includes/class-cntctfrm-settings.php:901
+#: includes/class-cntctfrm-settings.php:945
+#: includes/class-cntctfrm-settings.php:1057
+msgid "Required"
+msgstr "Обязательное"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:716
+#: includes/class-cntctfrm-settings.php:759
+#: includes/class-cntctfrm-settings.php:843
+#: includes/class-cntctfrm-settings.php:908
+#: includes/class-cntctfrm-settings.php:951
+#: includes/class-cntctfrm-settings.php:1058
+msgid "Visible"
+msgstr "Видимое"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:717
+#: includes/class-cntctfrm-settings.php:763
+#: includes/class-cntctfrm-settings.php:847
+#: includes/class-cntctfrm-settings.php:912
+#: includes/class-cntctfrm-settings.php:955
+#: includes/class-cntctfrm-settings.php:1059
+msgid "Disabled for editing"
+msgstr "Нет возможности редактировать"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:718
+#: includes/class-cntctfrm-settings.php:722
+#: includes/class-cntctfrm-settings.php:795
+#: includes/class-cntctfrm-settings.php:916
+#: includes/class-cntctfrm-settings.php:959
+msgid "Field's default value"
+msgstr "Значение полей по умолчанию"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:732
+msgid "Department selectbox"
+msgstr "Список отделов"
+
+#: includes/class-cntctfrm-settings.php:767
+msgid "Use User's name as a default value if the user is logged in."
+msgstr ""
+"Использовать имя Пользователя как значение по умолчанию, если пользователь "
+"залогинен."
+
+#: includes/class-cntctfrm-settings.php:768
+#: includes/class-cntctfrm-settings.php:852
+msgid ""
+"'Visible' and 'Disabled for editing' options will be applied only to logged-"
+"in users."
+msgstr ""
+"Опции \"Видимое\" и \"Нет возможности редактировать\" будут применены только "
+"к залогиненным пользователям."
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:782
+msgid "Location selectbox"
+msgstr "Список местоположений"
+
+#: includes/class-cntctfrm-settings.php:851
+msgid "Use User's email as a default value if the user is logged in."
+msgstr ""
+"Использовать Email Пользователя как значение по умолчанию, если пользователь "
+"залогинен."
+
+#: includes/class-cntctfrm-settings.php:873
+#, php-format
+msgid ""
+"Specify a mask which will be used for the phone validation, where * is a "
+"number. Use only the following symbols: %s"
+msgstr ""
+"Укажите маску, которая будет использоваться для проверки телефона, где * - "
+"это число. Используйте только следующие символы: %s"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:975
+msgid "Attachment block"
+msgstr "Прикрепить файл"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:977
+msgid "Users can attach the following file formats"
+msgstr "Пользователи могут прикрепить файлы таких типов"
+
+#: includes/class-cntctfrm-settings.php:997
+msgid "Multi-attachment"
+msgstr "Прикрепить несколько файлов"
+
+#: includes/class-cntctfrm-settings.php:999
+msgid "Enable to multiple file selection"
+msgstr "Включите, чтобы позволить прикреплять несколько файлов"
+
+#: includes/class-cntctfrm-settings.php:1029
+#: includes/class-cntctfrm-settings.php:1034
+msgid "Value 1"
+msgstr "Значение 1"
+
+#: includes/class-cntctfrm-settings.php:1030
+#: includes/class-cntctfrm-settings.php:1035
+msgid "Value 2"
+msgstr "Значение 2"
+
+#: includes/class-cntctfrm-settings.php:1054
+msgid "Title"
+msgstr "Название"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1055
+msgid "Field Type"
+msgstr "Тип поля"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1060
+msgid "Field's default/available value"
+msgstr "Значение полей по умолчанию"
+
+#: includes/class-cntctfrm-settings.php:1085
+msgid "Create Field"
+msgstr "Создать поле"
+
+#: includes/class-cntctfrm-settings.php:1090
+msgid "Google Analytics Measurement ID"
+msgstr "Google Analytics Идентификатор потока данных"
+
+#: includes/class-cntctfrm-settings.php:1095
+#, php-format
+msgid ""
+"Enter your %1$sMeasurement ID%2$s to track contact form submissions in "
+"Google Analytics."
+msgstr ""
+"Введите %1$sID измерения%2$s для отслеживания отправлений контактных форм в "
+"Google Analytics."
+
+#: includes/class-cntctfrm-settings.php:1096
+msgid "Google Analytics version 4 is required."
+msgstr "Требуется Google Analytics версии 4."
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1109
+msgid "Add to the form"
+msgstr "Добавить в форму"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1114
+msgid "Tips below the Attachment"
+msgstr "Пояснения после блока \"Прикрепить файл\""
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1121
+msgid "'Send me a copy' block"
+msgstr "Блок \"Отправить мне копию\""
+
+#: includes/class-cntctfrm-settings.php:1128
+msgid "GDPR Compliance"
+msgstr "Согласие с GDPR"
+
+#: includes/class-cntctfrm-settings.php:1133
+msgid "Link to Privacy Policy Page"
+msgstr "Ссылка на страницу политики конфиденциальности"
+
+#: includes/class-cntctfrm-settings.php:1170
+msgid "Activate for network"
+msgstr "Активировать для сети"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1286
+msgid "Agreement checkbox"
+msgstr "Чекбокс согласия с условиями"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1286
+msgid "Required checkbox for submitting the form"
+msgstr "Обязательный чекбокс для отправки формы"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1287
+msgid "Optional checkbox"
+msgstr "Дополнительный чекбокс"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1287
+msgid "Optional checkbox, the results of which will be displayed in email"
+msgstr "Дополнительный чекбокс, результаты которого будут отображены в email"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1298
+msgid "Delete an attachment file from the server after the email is sent"
+msgstr "Удалить прикрепленный файл с сервера после отправки email"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1304
+msgid "Email in HTML format sending"
+msgstr "Отправка еmail в формате HTML"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1308
+msgid "Limit for Message field"
+msgstr "Ограничение для поля \"Сообщение"
+
+#: includes/class-cntctfrm-settings.php:1310
+msgid "Min / Max symbols in the message"
+msgstr "Минимальное / максимальное количество символов в сообщении"
+
+#: includes/class-cntctfrm-settings.php:1312
+msgid "min"
+msgstr "мин"
+
+#: includes/class-cntctfrm-settings.php:1313
+msgid "max"
+msgstr "макс"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1318
+msgid "Display additional info in the email"
+msgstr "Отображение дополнительной информации в письме"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1325
+msgid "Sent from (IP address)"
+msgstr "Отправлено от (IP адрес)"
+
+#: includes/class-cntctfrm-settings.php:1325
+msgid "Example: Sent from (IP address): 127.0.0.1"
+msgstr "Пример: Отправлено от (IP адрес): 127.0.0.1"
+
+#: includes/class-cntctfrm-settings.php:1326
+msgid "Example: Date/Time: August 19, 2013 8:50 pm"
+msgstr "Пример: Дата/Время: 19 Августа, 2013 20:50"
+
+#: includes/class-cntctfrm-settings.php:1327
+msgid ""
+"Example: Sent from (referer):   https://bestwebsoft.com/contacts/contact-us/"
+msgstr ""
+"Пример: Отправлено от (referer):   https://bestwebsoft.com/contacts/contact-"
+"us/"
+
+#: includes/class-cntctfrm-settings.php:1328
+msgid ""
+"Example: Using (user agent): Mozilla/5.0 (Windows NT 6.2; WOW64) "
+"AppleWebKit/537.36 (KHTML, like Gecko) Chrome/28.0.1500.95 Safari/537.36"
+msgstr ""
+"Пример: Использование (user agent): Mozilla/5.0 (Windows NT 6.2; WOW64) "
+"AppleWebKit/537.36 (KHTML, like Gecko) Chrome/28.0.1500.95 Safari/537.36"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1334
+msgid "Language Settings"
+msgstr "Языковые настройки"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1347
+msgid "Add a language"
+msgstr "Добавить язык"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1351
+msgid "Change the names of the contact form fields and error messages"
+msgstr "Изменить имена полей контактной формы и сообщений об ошибках"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1357
+#: includes/class-cntctfrm-settings.php:1472
+#: includes/class-cntctfrm-settings.php:1591
+msgid "Default"
+msgstr "По умолчанию"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1372
+#: includes/class-cntctfrm-settings.php:1418
+msgid "click to expand/hide the list"
+msgstr "нажмите чтобы развернуть/свернуть список"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1381
+#: includes/class-cntctfrm-settings.php:1427
+msgid "Tips below the Attachment block"
+msgstr "Пояснения после блока \"Прикрепить файл\""
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1383
+#: includes/class-cntctfrm-settings.php:1429
+msgid "Send me a copy"
+msgstr "Отправить мне копию"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1387
+#: includes/class-cntctfrm-settings.php:1433
+msgid "Error message for the Name field"
+msgstr "Сообщение об ошибке для поля Имя"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1388
+#: includes/class-cntctfrm-settings.php:1434
+msgid "Error message for the Address field"
+msgstr "Сообщение об ошибке для поля Адрес"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1389
+#: includes/class-cntctfrm-settings.php:1435
+msgid "Error message for the Email field"
+msgstr "Сообщение об ошибке для поля Email"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1390
+#: includes/class-cntctfrm-settings.php:1436
+msgid "Error message for the Phone field"
+msgstr "Сообщение об ошибке для поля Телефон"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1391
+#: includes/class-cntctfrm-settings.php:1437
+msgid "Error message for the Subject field"
+msgstr "Сообщение об ошибке для поля Тема"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1392
+#: includes/class-cntctfrm-settings.php:1438
+msgid "Error message for the Message field"
+msgstr "Сообщение об ошибке для поля Сообщение"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1393
+#: includes/class-cntctfrm-settings.php:1439
+msgid "Error message for Limit for the Message field"
+msgstr "Сообщение об ошибке для ограничения поля Сообщение"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1394
+#: includes/class-cntctfrm-settings.php:1440
+msgid "Error message about the file type for the Attachment field"
+msgstr "Сообщение об ошибке о типе файла для поля \"Прикрепить файл\""
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1395
+#: includes/class-cntctfrm-settings.php:1441
+msgid ""
+"Error message while uploading a file for the Attachment field to the server"
+msgstr ""
+"Сообщение об ошибке при загрузке файла на сервер для поля \"Прикрепить файл\""
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1396
+#: includes/class-cntctfrm-settings.php:1442
+msgid "Error message while moving the file for the Attachment field"
+msgstr "Сообщение об ошибке при перемещении файла для поля \"Прикрепить файл\""
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1397
+#: includes/class-cntctfrm-settings.php:1443
+msgid "Error message when file size limit for the Attachment field is exceeded"
+msgstr ""
+"Сообщение об ошибке, когда размер файла превышает размер разрешенного "
+"сервером для поля \"Прикрепить файл\""
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1398
+#: includes/class-cntctfrm-settings.php:1444
+msgid "Error message for the Captcha field"
+msgstr "Сообщение об ошибке для поля Captcha"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1399
+#: includes/class-cntctfrm-settings.php:1445
+msgid "Error message for the Dropdown field"
+msgstr "Сообщение об ошибке для поля Dropdown"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1400
+#: includes/class-cntctfrm-settings.php:1446
+msgid "Error message for the whole form"
+msgstr "Сообщение об ошибке для всей формы"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1462
+msgid "Use the changed names of the contact form fields in the email"
+msgstr "Использовать измененные имена полей контактной формы в email"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1468
+msgid "Action after email is sent"
+msgstr "Действие после отправки письма"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1470
+msgid "Display text"
+msgstr "Отобразить текст"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1487
+#: includes/class-cntctfrm-settings.php:1504
+msgid "Text"
+msgstr "Текст"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1518
+msgid "Redirect to the page"
+msgstr "Перенаправление на страницу"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1520
+msgid "Url"
+msgstr "Ссылка"
+
+#: includes/class-cntctfrm-settings.php:1543
+#, php-format
+msgid ""
+"Please enable JavaScript to change '%1$s', '%2$s', '%3$s', '%4$s' options "
+"and for fields sorting."
+msgstr ""
+"Включите JavaScript для изменения параметров '%1$s', '%2$s', '%3$s', '%4$s' "
+"и для сортировки полей."
+
+#: includes/class-cntctfrm-settings.php:1544
+#: includes/class-cntctfrm-settings.php:1563
+msgid "Form layout"
+msgstr "Шаблон формы"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1545
+#: includes/class-cntctfrm-settings.php:1631
+msgid "Labels position"
+msgstr "Расположение имен полей"
+
+#: includes/class-cntctfrm-settings.php:1546
+#: includes/class-cntctfrm-settings.php:1649
+msgid "Labels align"
+msgstr "Выравнивание имен полей"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1547
+#: includes/class-cntctfrm-settings.php:1575
+msgid "Submit position"
+msgstr "Позиция кнопки 'Отправить'"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1548
+#: includes/class-cntctfrm-settings.php:1680
+msgid "Add tooltips"
+msgstr "Добавить подсказки"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1549
+#: includes/class-cntctfrm-settings.php:1721
+msgid "Style options"
+msgstr "Настройки стиля"
+
+#: includes/class-cntctfrm-settings.php:1567
+msgid "One column"
+msgstr "Одна колонка"
+
+#: includes/class-cntctfrm-settings.php:1570
+msgid "Two columns"
+msgstr "Две колонки"
+
+#: includes/class-cntctfrm-settings.php:1579
+#: includes/class-cntctfrm-settings.php:1620
+#: includes/class-cntctfrm-settings.php:1638
+#: includes/class-cntctfrm-settings.php:1653
+msgid "Left"
+msgstr "Слева"
+
+#: includes/class-cntctfrm-settings.php:1582
+#: includes/class-cntctfrm-settings.php:1626
+#: includes/class-cntctfrm-settings.php:1641
+#: includes/class-cntctfrm-settings.php:1659
+msgid "Right"
+msgstr "Справа"
+
+#: includes/class-cntctfrm-settings.php:1587
+msgid "Width"
+msgstr "Ширина"
+
+#: includes/class-cntctfrm-settings.php:1595
+msgid "Custom"
+msgstr "Пользовательская"
+
+#: includes/class-cntctfrm-settings.php:1602
+msgid "px"
+msgstr "пикс"
+
+#: includes/class-cntctfrm-settings.php:1616
+msgid "Form align"
+msgstr "Выравнивание формы"
+
+#: includes/class-cntctfrm-settings.php:1623
+#: includes/class-cntctfrm-settings.php:1656
+msgid "Center"
+msgstr "По центру"
+
+#: includes/class-cntctfrm-settings.php:1635
+msgid "Top"
+msgstr "Сверху"
+
+#: includes/class-cntctfrm-settings.php:1644
+msgid "Bottom"
+msgstr "Снизу"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1664
+msgid "Errors output"
+msgstr "Отображение ошибок"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1667
+msgid "Display error messages"
+msgstr "Отображать сообщения об ошибках"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1668
+msgid "Color of the input field errors."
+msgstr "Отображать ошибки цветом для полей ввода."
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1669
+msgid "Display error messages & color of the input field errors"
+msgstr "Отображать сообщения об ошибках и цвет полей ввода с ошибками"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1674
+msgid "Add placeholder to the input blocks"
+msgstr "Добавить вспомогательный текст в поля ввода"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1694
+msgid "Email address"
+msgstr "Email"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1725
+msgid "Text color"
+msgstr "Цвет текста"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1730
+#: includes/class-cntctfrm-settings.php:1739
+#: includes/class-cntctfrm-settings.php:1752
+#: includes/class-cntctfrm-settings.php:1760
+#: includes/class-cntctfrm-settings.php:1768
+#: includes/class-cntctfrm-settings.php:1776
+#: includes/class-cntctfrm-settings.php:1789
+#: includes/class-cntctfrm-settings.php:1797
+#: includes/class-cntctfrm-settings.php:1809
+#: includes/class-cntctfrm-settings.php:1826
+#: includes/class-cntctfrm-settings.php:1834
+#: includes/class-cntctfrm-settings.php:1842
+msgid "Select Color"
+msgstr "Выбрать цвет"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1733
+msgid "Label text color"
+msgstr "Цвет текста"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1742
+msgid "Placeholder color"
+msgstr "Цвет вспомогательного текста"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1747
+msgid "Errors color"
+msgstr "Цвет ошибок"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1755
+msgid "Error text color"
+msgstr "Цвет текста для ошибок"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1763
+msgid "Background color of the input field errors"
+msgstr "Цвет фона для полей ввода с ошибками"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1771
+msgid "Border color of the input field errors"
+msgstr "Цвет рамки для полей ввода с ошибками"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1779
+msgid "Placeholder color of the input field errors"
+msgstr "Цвет вспомогательного текста для полей ввода с ошибками"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1784
+msgid "Input fields"
+msgstr "Поля ввода"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1792
+msgid "Input fields background color"
+msgstr "Цвет фона для полей ввода"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1800
+msgid "Text fields color"
+msgstr "Цвет текста для полей ввода"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1804
+msgid "Border width in px, numbers only"
+msgstr "Ширина рамки в пикселях, только цифры"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1812
+#: includes/class-cntctfrm-settings.php:1845
+msgid "Border color"
+msgstr "Цвет рамки"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1817
+msgid "Submit button"
+msgstr "Кнопка Отправить"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1821
+msgid "Width in px, numbers only"
+msgstr "Ширина в пикселях, только цифры"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1829
+msgid "Button color"
+msgstr "Цвет кнопки"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1837
+msgid "Button text color"
+msgstr "Цвет текста для кнопки"
+
+# @ contact_form
+#: includes/class-cntctfrm-settings.php:1857
+msgid "Contact Form | Preview"
+msgstr "Contact Form | Предпросмотр"
+
+#: includes/class-cntctfrm-settings.php:1858
+msgid "Drag the necessary field to sort fields."
+msgstr "Перетащите необходимое поле для сортировки полей."
+
+#: includes/class-cntctfrm-settings.php:2016
+#, php-format
+msgid "between %1$d, and %2$d characters"
+msgstr "между символами %1$d и %2$d"
+
+#: includes/class-cntctfrm-settings.php:2233
+msgid "Contact Form Shortcode"
+msgstr "Шорткод Contact Form"
+
+#: includes/class-cntctfrm-settings.php:2237
+msgid "Add Contact Form  to your page or post using the following shortcode:"
+msgstr ""
+"Добавьте Contact Form в свои записи или страницы, используя следующий "
+"шорткод:"
+
+# @ contact_form
+#~ msgid "If you upgrade to Pro version all your settings will be saved."
+#~ msgstr "При установке Pro версии все ваши настройки сохраняются."
+
+#~ msgid "Measurement ID"
+#~ msgstr "Идентификатор потока данных"
+
+#~ msgid "Want to know how to add your Measurement ID?"
+#~ msgstr "Хотите узнать, как добавить свой Measurement ID?"
+
+# @ contact_form
+#~ msgid "Language settings for the field names in the form"
+#~ msgstr "Языковые настройки для имён полей в форме"
+
+#~ msgid "Tracking ID"
+#~ msgstr "Отслеживание ID"
+
+#~ msgid "Text for Privacy Policy Link"
+#~ msgstr "Текст для ссылки политики конфиденциальности"
+
+# @ contact_form
+#~ msgid ""
+#~ "If you would like to add the Contact Form to your website, just copy and "
+#~ "paste this shortcode to your post or page or widget"
+#~ msgstr ""
+#~ "Если вы хотите добавить контактную форму на свой сайт, вам нужно только "
+#~ "скопировать и вставить шорткод в контент страницы, записи или виджета"
+
+# @ default
+#~ msgid "Save Changes"
+#~ msgstr "Сохранить изменения"
+
+# @ contact_form
+#~ msgid "Contact Form"
+#~ msgstr "Contact Form"
+
+#~ msgid "All plugin settings were restored."
+#~ msgstr "Все настройки плагина восстановлены."
+
+#~ msgid "How to Use Step-by-step Instruction"
+#~ msgstr "Пошаговая инструкция по использованию плагина"
+
+# @ contact_form
+#~ msgid "Additional settings"
+#~ msgstr "Дополнительные настройки"
+
+#~ msgid "Custom code"
+#~ msgstr "Пользовательский код"
+
+# @ contact_form
+#~ msgid "Go PRO"
+#~ msgstr "Перейти на PRO версию"
+
+# @ contact_form
+#~ msgid "Notice"
+#~ msgstr "Обратите внимание"
+
+# @ contact_form
+#~ msgid ""
+#~ "If you would like to add a Contact Form to your page or post, please use "
+#~ "%s button"
+#~ msgstr ""
+#~ "Если вы хотите добавить контактную форму на вашу страницу или в запись, "
+#~ "то используйте кнопку %s"
+
+#~ msgid ""
+#~ "You can add the Contact Form to your page or post by clicking on %s "
+#~ "button in the content edit block using the Visual mode. If the button "
+#~ "isn't displayed, please use the shortcode %s or %s where * stands for "
+#~ "Contact Form language."
+#~ msgstr ""
+#~ "Вы можете добавить контактную форму на вашу страницу или в запись, нажав "
+#~ "на кнопку %s в блоке редактирования контента в режиме Visual. Если кнопка "
+#~ "не отображается, пожалуйста, используйте шорткод %s или %s где * "
+#~ "обозначает язык контактной формы."
+
+#~ msgid "Add field 'Reply-To' to the email header"
+#~ msgstr "Добавить поле 'Reply-To' в заголовок емейла"
+
+#~ msgid "Field 'Reply-To' will be initialized by user email"
+#~ msgstr ""
+#~ "Поле 'Reply-To' будет проинициализировано электронной почтой пользователя"
+
+# @ contact_form_pro
+#~ msgid "Auto Response"
+#~ msgstr "Автоответ"
+
+# @ contact_form
+#~ msgid ""
+#~ "You can use %%NAME%% to display data from the email field and %%MESSAGE%% "
+#~ "to display data from the Message field, as well as %%SITENAME%% to "
+#~ "display blog name."
+#~ msgstr ""
+#~ "Вы можете использовать %%NAME%% для отображения данных поля емейла, %"
+#~ "%MESSAGE%% для отображения данных поля Сообщений и %%SITENAME%% для "
+#~ "отображения названия блога."
+
+#~ msgid ""
+#~ "Please enable JavaScript to change '%s', '%s' options and for fields "
+#~ "sorting."
+#~ msgstr ""
+#~ "Пожалуйста, включите JavaScript для изменения опций '%s', '%s' и "
+#~ "сортировки полей."
+
+#~ msgid "Example: Sent from (IP address):   127.0.0.1"
+#~ msgstr "Пример: Отправлено от (IP адрес):   127.0.0.1"
+
+#~ msgid ""
+#~ "Example: Using (user agent):    Mozilla/5.0 (Windows NT 6.2; WOW64) "
+#~ "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/28.0.1500.95 Safari/537.36"
+#~ msgstr ""
+#~ "Пример: Используя (user agent): Mozilla/5.0 (Windows NT 6.2; WOW64) "
+#~ "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/28.0.1500.95 Safari/537.36"
+
+# @ contact_form
+#~ msgid "Example: Sent from (IP address):\t127.0.0.1"
+#~ msgstr "Пример: Отправлено от (IP адрес):\t127.0.0.1"
+
+# @ contact_form
+#~ msgid "Example: Date/Time:\tAugust 19, 2013 8:50 pm"
+#~ msgstr "Пример: Дата/Время:\tАвгуст 19, 2013 8:50"
+
+# @ contact_form
+#~ msgid ""
+#~ "Example: Sent from (referer):\thttps://bestwebsoft.com/contacts/contact-"
+#~ "us/"
+#~ msgstr ""
+#~ "Пример: Отправлено от (referer):\thttps://bestwebsoft.com/contacts/"
+#~ "contact-us/"
+
+# @ contact_form
+#~ msgid ""
+#~ "Example: Using (user agent):\tMozilla/5.0 (Windows NT 6.2; WOW64) "
+#~ "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/28.0.1500.95 Safari/537.36"
+#~ msgstr ""
+#~ "Пример: Используя (user agent):\tMozilla/5.0 (Windows NT 6.2; WOW64) "
+#~ "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/28.0.1500.95 Safari/537.36"
+
+#~ msgid ""
+#~ "Deprecated shortcode %1s from the %2s plugin is used on your site. Please "
+#~ "replace it with %3s. If you close this message it'll appear again after "
+#~ "deprecated shortcode reuse."
+#~ msgstr ""
+#~ "Устаревший шорткод %1s плагина %2s используется на вашем сайте. "
+#~ "Пожалуйста, замените его на %3s. Если закрыть это сообщение, оно появится "
+#~ "снова после повторного использования устаревшего шорткода."

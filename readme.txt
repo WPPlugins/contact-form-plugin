@@ -1,252 +1,1151 @@
-﻿=== Contact Form ===
+=== Contact Form by BestWebSoft - Advanced WP Contact Form Builder for WordPress ===
 Contributors: bestwebsoft
-Donate link: https://www.2checkout.com/checkout/purchase?sid=1430388&quantity=10&product_id=13
-Tags: Contact Form, text, contact, form, contacts, contakt form, request, contact me, feedback form, feedback, contact button, contact form plugin, contacts form plugin, attachment, send, copy, atachment, send copy
-Requires at least: 2.9
-Tested up to: 3.4.2
-Stable tag: 3.26
+Donate link: https://bestwebsoft.com/donate/
+Tags: wp contact form, contact widget, shortcode contact form, contact button, contact page
+Requires at least: 6.5
+Tested up to: 7.1.4
+Stable tag: 4.4.1
+License: GPLv2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Add Contact Form to your WordPress website.
+The most powerful and user-friendly WordPress contact form plugin. Create beautiful contact forms, widgets and pages using shortcodes.
 
 == Description ==
 
-Contact Form allows you to add a feedback form easilly and simply to a post or a page.
+**Contact Form by BestWebSoft** is an advanced form builder for WordPress that makes it easy to create and manage contact forms on your website. Receive messages from visitors directly to your email by using convenient shortcodes to insert contact forms into pages, posts or widgets.
 
-<a href="http://wordpress.org/extend/plugins/contact-form-plugin/faq/" target="_blank">FAQ</a>
-<a href="http://bestwebsoft.com/plugin/contact-form/" target="_blank">Support</a>
+Looking for a Contact Form 7 alternative? Our plugin offers similar functionality with an even more intuitive interface and additional features.
 
-= Features =
+### Key Benefits:
 
-* Actions: There is a possibility of choosing where to send email messages. This can be either any user of the website or any other email.
-* Actions: Ability to add a field for attaching a file to the contact form.
-* Actions: Ability to add a field for sending a copy of the letter to the user who fills out a contact form. A copy will be sent to email, specified while filling the contact form.
-* Label: There is a possibility to change a label when the fields of the form are displayed.
+- **WP Contact Form**: Create beautiful contact forms for your WordPress site without any coding
+- **Contact Widget**: Add contact forms to your sidebar or other widget areas
+- **Shortcode Contact Form**: Insert forms anywhere using simple shortcodes
+- **Contact Button Style**: Customize your submit button with professional styling options
+- **Contact Page**: Create dedicated contact pages for better user engagement
+- **GDPR Compliant**: Built-in data protection features
+- **Responsive Layout**: Forms adapt to any device and screen size
+- **Spam Protection**: Protect your forms using CAPTCHA or reCaptcha
+- **Customizable Fields**: Make any field required or optional
+- **File Attachments**: Allow users to attach multiple files to their messages
+- **Similar to Contact Form 7**: Familiar interface for those switching from CF7
+
+### Why Choose Contact Form by BestWebSoft?
+
+- **Easy Integration**: Simply add [bestwebsoft_contact_form] shortcode to any page or post
+- **Multiple Forms Support**: Create unlimited forms with different fields and settings
+- **Advanced Validation**: Ensure data quality with built-in field validation
+- **Custom Email Templates**: Customize email notifications for both admin and users
+- **Database Storage**: Option to store all form submissions in your WordPress database
+- **Multi-language Support**: Translate your forms into any language
+- **Developer Friendly**: Clean code and extensive documentation for customization
+- **Regular Updates**: Constant improvements and compatibility updates
+- **Professional Support**: Get help when you need it from our dedicated support team
+
+### Perfect For:
+
+- Contact pages
+- Feedback forms
+- Support request forms
+- Quote request forms
+- Newsletter signups
+- Job application forms
+- Customer surveys
+
+[View Demo](https://bestwebsoft.com/demo-for-contact-form-pro/?ref=readme)
+
+https://www.youtube.com/watch?v=F_piQa0hmkU
+
+= Free Features =
+
+* Powerful WordPress Contact Form Integration - Add forms to any post, page or widget using simple shortcode
+* Complete GDPR Compliance Tools - Protect user data and maintain privacy standards
+* Advanced Data Validation - Ensure data quality before form submission
+* Message Length Control - Set character limits for message text fields
+* Smart Email Copy System - Send copies of submitted messages to specified email addresses
+* Flexible Email Routing - Receive submissions to default admin or custom email addresses
+* Comprehensive Submission Data - Get detailed sender information in email notifications:
+    * Secure IP address tracking
+    * Precise timestamp data
+    * Referral source tracking
+    * Browser/device information
+* Modern Responsive Design - Forms adapt perfectly to all devices and screen sizes
+* Custom Field Labels - Edit and personalize all form field labels
+* Required Fields Management - Make any fields mandatory or optional
+* Enhanced Contact Fields - Configure name, address and phone fields
+* Advanced File Handling - Allow multiple file attachments
+* Extended Form Fields - Enable additional pre-built form elements
+* E-sign Form Field - Enable sign form element
+* Two-Column Layout Option - Create professional multi-column forms
+* Contact Form display in popup
+* Custom Form Width - Adjust form width to match your design
+* Drag & Drop Field Order - Easily reorganize form fields
+* Multi-Language Support - Translate forms using the built-in language customizer
+* Premium Spam Protection - Secure forms with [Captcha](https://bestwebsoft.com/products/wordpress/plugins/captcha/?k=45dcf2a5ccd70a7fc8606f8030730ac7) or [reCaptcha](https://bestwebsoft.com/products/wordpress/plugins/google-captcha/?k=159789f556e3a9c58df8f25384903ba5)
+* Unlimited Forms - Create multiple forms with [Contact Form Multi](https://bestwebsoft.com/products/wordpress/plugins/contact-form-multi/?k=34543c152eff369d529e9b4da85985a9)
+* Database Integration - Save messages with [Contact Form to DB](https://bestwebsoft.com/products/wordpress/plugins/contact-form-to-db/?k=d7d962591b5be0ce6c27af778b1b36ee)
+* Newsletter Integration - Add form users to [Subscriber](https://bestwebsoft.com/products/wordpress/plugins/subscriber/?k=2ce0827916414c9c8576110f13560030) lists
+* Anti-Spam Protection - Control submission frequency with [Limit Attempts](https://bestwebsoft.com/products/wordpress/plugins/limit-attempts/?k=129e34c19fc68ae4a15b4fc1b4983081)
+* WordPress Compatibility - Works perfectly with latest WordPress version
+* Quick Setup - Simple settings for fast deployment without coding
+* Extensive Documentation - Detailed guides and video tutorials
+* Global Support - Multi-language and RTL ready
+* Send test email
+* Use Gutenberg block
+* Block Non-Latin Characters
+
+> **Pro Features**
+>
+> All features from Free version included plus:
+>
+> * Advanced Custom Fields - Create unlimited custom form fields
+> * Smart Department Routing - Add department selection and message sorting
+> * Enhanced Privacy Options - Add customizable terms and privacy checkboxes
+> * Intelligent Auto-Fill - Pre-populate fields for logged-in users
+> * Professional Email Headers - Add "Reply to" email address in message headers
+> * Default Text Options - Set pre-filled subject and message content
+> * Phone Validation - Ensure correct phone number formats
+> * Complete Field Control - Show, hide or disable core fields:
+>     * Name field
+>     * Email field
+>     * Subject field
+>     * Message field
+> * Auto-Response System - Send customized automatic replies
+> * Analytics Integration - Track form submissions with Google Analytics
+> * Custom Code Integration - Add custom code through settings panel
+> * Use Honeypot field
+> * Advanced Form Styling:
+>     * No-code style customization
+>     * Complete alignment control
+>     * Custom submit button design
+> * Enable animation for popup
+> * Enhanced User Experience - Customizable tooltips and placeholders
+> * Priority Support - Get answers within one business day ([Support Policy](https://bestwebsoft.com/support-policy/))
+>
+> [Upgrade to Pro Now](https://bestwebsoft.com/products/wordpress/plugins/contact-form/?k=4028655c87316c98ae9ac7ca1928067f)
+
+If you have a feature suggestion or idea you'd like to see in the plugin, we'd love to hear about it! [Suggest a Feature](https://support.bestwebsoft.com/hc/en-us/requests/new)
+
+= Documentation & Videos =
+
+* [[Doc] User Guide](https://bestwebsoft.com/documentation/contact-form/)
+* [[Doc] Installation](https://bestwebsoft.com/documentation/how-to-install-a-wordpress-product/how-to-install-a-wordpress-plugin/)
+* [[Doc] Purchase](https://bestwebsoft.com/documentation/how-to-purchase-a-wordpress-plugin/how-to-purchase-wordpress-plugin-from-bestwebsoft/)
+* [[Video] Purchase, Installation, Configuration Tutorial](https://www.youtube.com/watch?v=k1wq00ajACo)
+* [[Video] Installation Instruction](https://www.youtube.com/watch?v=JwG2c4PcO8o)
+
+= Help & Support =
+
+Visit our Help Center if you have any questions, our friendly Support Team is happy to help — <https://support.bestwebsoft.com/>
+
+= Affiliate Program =
+
+Earn 20% commission by selling the premium WordPress plugins and themes by BestWebSoft — [https://bestwebsoft.com/affiliate/](https://bestwebsoft.com/affiliate/?utm_source=plugin&utm_medium=readme&utm_campaign=affiliate_program)
 
 = Translation =
 
-* Arabic (ar) (thanks to Hammad Alshammari (ABU HATIM), www.abuhatim.net)
-* Bulgarian (bg_BG) (thanks to Martin Jekov)
-* Brazilian Portuguese (pt_BR) (thanks to <a href="mailto:brenojac@gmail.com">Breno Jacinto</a>, www.iconis.org.br)
-* Czech (cs_CZ) (thanks to Petr Zápotocký)
-* Danish (da_DK) (thanks to Mads Hannibal)
-* Dutch (nl_NL) (thanks  to <a href="ronald@hostingu.nl">HostingU, Ronald Verheul</a>, Jan Boeijink )
-* Persian (fa_IR) (thanks to <a href="me@alirezaJamali.net">Alireza Jamali</a>, alirezajamali.net)
-* French (fr_FR) (thanks to Alain Thomas and Vincent Cibelli)
-* German (de_DE) (thanks to Hartung Thomas)
-* Greek (el_GR) (thanks to Pantelis Panteloglou)
-* Hebrew (he_IL) (thanks to Sagive SEO)
-* Hindi (hi_IN) (thanks to <a href="mailto:ash.pr@outshinesolutions.com">Team Outshine</a>)
-* Italian (it_IT) (thanks to <a href="mailto:ilian@ultra-violet.it">Ilian Gagliardi</a>)
+* Afrikaans (af_ZA) (thanks to [Aldu](mailto:alducornelissen@gmail.com))
+* Brazilian Portuguese (pt_BR) (thanks to [Breno Jacinto](mailto:brenojac@gmail.com), www.iconis.org.br, [DJIO](mailto:wordpress@djio.com.br), www.djio.com.br)
+* Catalan (ca) (thanks to [Jose Bescos](mailto:jmbescos@ibidemgroup.com) - www.ibidemgroup.com)
+* Chinese (zh_CN) (thanks to [kplam](mailto:kplam@qq.com))
+* Czech (cs_CZ) (thanks to [Michal Kučera](mailto:kucerami@gmail.com), www.n0lim.it, [PaMaDeSSoft](mailto:info@pamadessoft.cz), www.pamadessoft.cz)
+* Danish (da_DK) (thanks to [Kasper Jensen](mailto:support@teknisk-support.com), www.teknisk-support.com)
+* Dutch (nl_NL) (thanks to [Olivier Smet](mailto:olivier.smet@dynata.nl))
+* Estonian (et) (thanks to [Feliks](mailto:feliks@veebimeister.com), www.veebimeister.com)
+* French (fr_FR) (thanks [Capronnier Luc](mailto:lcapronnier@yahoo.com))
+* German (de_DE) (thanks to [Alex](mailto:private18@web.de))
+* Greek (el) (thanks to Dimitris Karantonis, www.soft4real.com/en-UK)
+* Indonesian (id_ID) (thanks to [Jordan Silaen](mailto:jordan.silaen@chameleonjohn.com), www.chameleonjohn.com)
 * Japanese (ja) (thanks to Foken)
-* Norwegian (nb_NO) (thanks to Tore Hjartland)
-* Polish (pl_PL) (thanks to Jarek Spirydowicz)
-* Romanian (ro_RO) (thanks to George Bejan and Cosmin Berescu)
+* Norwegian (nb_NO) (thanks to [Per Rommetveit](mailto:bestwebsoftcontact@nordsoft.no))
 * Russian (ru_RU)
-* Serbian (sr_RS) (thanks to Georgijevic Team, www.georgijevic.info)
-* Spanish (es_ES) (thanks to Jesús Parra)
-* Swedish (sv_SV) (thanks to Martin Tonek)
-* Turkish (tr_TR) (thanks to <a herf="mailto:d-bulent@hotmail.com ">Devrim Bulent Ibis</a>, www.devrimhoca.com)
+* Slovak (sk_SK) (thanks to [Michal Vittek](mailto:michal.vittek@wp.sk), www.wp.sk)
+* Spanish (es_ES) (thanks to Javitopo)
+* Swedish (sv_SE) (thanks to Martin Tonek, [Joakim Lindskog](mailto:joakim@limewoodmedia.com), [Maarten van den Driest](mailto:maarten@vandendriest.com) - www.crossanddot.nl)
+* Turkish (tr) (thanks to Can Atasever, www.canatasever.com)
+* Ukrainian (uk)
+* Vietnamese (vi) (thanks to [Dich Anh Viet](mailto:bizover@gmail.com), www.bizover.net)
 
-If you create your own language pack or update the existing one, you can send <a href="http://codex.wordpress.org/Translating_WordPress" target="_blank">the text in PO and MO files</a> for <a href="http://bestwebsoft.com/" target="_blank">BWS</a> and we'll add it to the plugin. You can download the latest version of the program for work with PO and MO files <a href="http://www.poedit.net/download.php" target="_blank">Poedit</a>.
+Some of these translations are not complete. We are constantly adding new features which should be translated. If you would like to create your own language pack or update the existing one, you can send [the text of PO and MO files](https://codex.wordpress.org/Translating_WordPress) to [BestWebSoft](https://support.bestwebsoft.com/hc/en-us/requests/new) and we'll add it to the plugin. You can download the latest version of the program for work with PO and MO [files Poedit](https://www.poedit.net/download.php).
 
-= Technical support =
+= Recommended Plugins =
 
-Dear users, our plugins are available for free download. If you have any questions or propositions regarding functionality of our plugins (current options, new options, current issues) please feel free to contact us. Please note that we accept requests in English language only. All messages on another languages wouldn't be accepted. 
+The author of the Contact Form also recommends the following plugins:
 
-Also, emails which are reporting about plugin's bugs are accepted for investigation and fixing. Your request must contain URL of the website, issues description and WordPress admin panel access. Plugin customization based on your Wordpress theme is a paid service (standard price is $10, but it could be higer and depends on the complexity of requested changes). We will analize existing issue and make necessary changes after 100% pre-payment.All these paid changes and modifications could be included to the next version of plugin and will be shared for all users like an integral part of the plugin. Free fixing services will be provided for user who send translation on their native language (this should be a new translation of a certain plugin, and you can check available translations on the official plugin page).
+* [SMTP](https://bestwebsoft.com/products/wordpress/plugins/smtp/) – Configure SMTP server to receive email messages from WordPress to Gmail, Yahoo, Hotmail and other services.
+* [Captcha](https://bestwebsoft.com/products/wordpress/plugins/captcha/?k=45dcf2a5ccd70a7fc8606f8030730ac7) – #1 super security anti-spam captcha plugin for WordPress forms.
+* [reCaptcha](https://bestwebsoft.com/products/wordpress/plugins/google-captcha/?k=159789f556e3a9c58df8f25384903ba5) –  Protect WordPress website forms from spam entries with reCaptcha.
+* [Limit Attempts](https://bestwebsoft.com/products/wordpress/plugins/limit-attempts/?k=129e34c19fc68ae4a15b4fc1b4983081) – Protect WordPress website against brute force attacks. Limit rate of login attempts.
+* [Contact Form Multi](https://bestwebsoft.com/products/wordpress/plugins/contact-form-multi/?k=34543c152eff369d529e9b4da85985a9) – Add unlimited number of contact forms to WordPress website.
+* [Contact Form to DB](https://bestwebsoft.com/products/wordpress/plugins/contact-form-to-db/?k=d7d962591b5be0ce6c27af778b1b36ee) – Save and manage contact form messages. Never lose important data.
+* [Updater](https://bestwebsoft.com/products/wordpress/plugins/updater/?k=982fae837f4c6e3b152183537448dbca) – Automatically check and update WordPress website core with all installed plugins and themes to the latest versions.
+
+= Credits =
+
+* This plugin, when certain options are activated, may connect to Google Analytics (Google LLC) servers to process information about the submission of contact forms. <https://analytics.google.com/> Terms of service <https://www.google.com/analytics/>. Privacy Policy <https://policies.google.com/privacy>.
+* This plugin incorporates a license verification mechanism to ensure the authenticity of your license key and provide access to premium features and updates. The verification process involves connecting securely to our external service hosted at BestWebSoft website <https://bestwebsoft.com>. Privacy Policy <https://bestwebsoft.com/privacy-policy/>. End user license agreement <https://bestwebsoft.com/end-user-license-agreement/>.
 
 == Installation ==
 
-1. Upload `Contact Form` folder to the `/wp-content/plugins/` directory.
-2. Activate the plugin through the 'Plugins' menu in your WordPress admin panel.
-3. You can adjust necessary settings through your WordPress admin panel in "Settings" > "Contact Form".
-4. Create a page or a post and insert shortcode [contact_form] to the text.
+1. Upload the `contact-form-plugin` folder to the `/wp-content/plugins/` directory.
+2. Activate the plugin using the 'Plugins' menu in your WordPress admin panel.
+3. You can adjust the necessary settings using your WordPress admin panel in "Contact Form".
+4. Create a page or a post and insert the shortcode [bestwebsoft_contact_form] into the text.
+
+[View a PDF version of Step-by-step Instruction on Contact Form Installation](https://bestwebsoft.com/documentation/how-to-install-a-wordpress-product/how-to-install-a-wordpress-plugin/).
+
+https://www.youtube.com/watch?v=JwG2c4PcO8o
 
 == Frequently Asked Questions ==
 
-= Where I can find settings to adjust work of the plugin after activation? =
+= How do I add a contact form to my WordPress website? =
 
-In the 'Plugin' menu you can find a link to the settings page.
+You can add the contact form in three ways:
+1. Use shortcode [bestwebsoft_contact_form] in any post or page
+2. Add the form as a widget through Appearance > Widgets
+3. Use PHP code <?php echo do_shortcode('[bestwebsoft_contact_form]'); ?> in your template files
 
-= After plugin installation I haven't adjusted the settings. What is the default email address which will be used for a contact via the form? =
+= Is this plugin compatible with Contact Form 7 styles and templates? =
 
-Default address which was specified during WordPress installation will be used by the Contact Form plugin as the default email address.
+While our plugin is a great alternative to Contact Form 7, it uses its own styling system. However, you can easily customize the form appearance to match your existing Contact Form 7 designs through our intuitive settings panel.
 
-= How can I add Contact Form to my website? =
+= Can I create multiple contact forms with different fields? =
 
-You need to put [contact_form] shortcode into your page or some post.
+Yes, with our Contact Form Multi add-on, you can create unlimited forms with different fields, settings, and email recipients. Each form will have its own unique shortcode.
 
-= After user is choosen via plugin settings page I have got this error: "Please input correct email. Settings are not saved." =
+= How do I make my contact form GDPR compliant? =
 
-This means that you have made a syntax error.
+Our plugin includes built-in GDPR compliance features:
+1. Enable privacy checkbox
+2. Add custom privacy policy text
+3. Include data processing information
 
-= How to use other language files with the Contact Form? = 
+= How can I protect my contact form from spam? =
 
-Here is an example for German language files.
+We offer multiple spam protection methods:
+1. Integration with Google reCaptcha
+2. Built-in Captcha support
+3. Custom validation rules
+4. Email filtering options
+5. Honeypot fields
 
-1. In order to use another language for WordPress it is necessary to set the WP version to the required language and in configuration wp file - `wp-config.php` in the line `define('WPLANG', '');` write `define('WPLANG', 'de_DE');`. If everything is done properly admin panel will be in German.
+= Can I customize the email notifications? =
 
-2. Make sure that there are files `de_DE.po` and `de_DE.mo` in the plugin (in the languages folder which is in the root of the plugin).
+Yes, you can customize:
+1. Email recipients
+2. Subject line
+3. Message format
+4. Reply-to address
+5. Copy (CC) recipients
+6. Auto-response messages
+7. Email templates
 
-3. If there are no such files it will be necessary to copy other files from this folder (for example, for Russian or Italian language) and rename them (you should write `de_DE` instead of `ru_RU` in the both files).
+= Does the contact form work with WordPress page builders? =
 
-4. The files can be edited with the help of the program Poedit - http://www.poedit.net/download.php - please load this program, install it, open the file with this program (required language file) and for each line in English write translation in German.
+Yes, our contact form works seamlessly with popular page builders including:
+- Elementor
+- Divi Builder
+- WPBakery Page Builder
+- Gutenberg
+- Beaver Builder
 
-5. If everything is done properly all lines will be in German in admin panel and on the frontend.
+= How do I style my contact form to match my website design? =
+
+You can customize your form appearance through:
+1. Built-in style settings
+2. Custom CSS classes
+3. Color picker for form elements
+4. Field layout options
+5. Responsive design settings
+
+= Where can I find the settings to adjust the plugin work after activation? =
+
+You can find the link to the Settings Page in the Plugin menu.
+
+= I haven't adjusted the settings after the plugin installation. What is the default email address used for a contact via the form? =
+
+The address specified during WordPress installation will be used by the Contact Form plugin as the default one.
+
+= I chose a user via the plugin settings and got this error: "Please enter a valid email address. Settings are not saved." =
+
+This means that you made a syntax error.
+
+= How to add the contact form not in English? =
+
+1. Add a language in the block "Language settings for the field names in the form" on the plugin settings page.
+2. Mark the check box (if it's not marked yet) in the block  "Change the names of the contact form fields and error messages", choose the necessary tab, click the arrow to expand the list of the fields and fill in the fields. Choose the necessary tab in the block "Action after email is sent" as well and fill in the field. Save the changes.
+3. You will see the shortcode under the tab with the necessary language. Please paste that shortcode to the page or post.
+
+= I'm not receiving messages from Contact Form OR the plugin does not send an email - "Sorry, email message could not be delivered." =
+
+Please follow the instructions below:
+
+1. Please check the plugin settings '/wp-admin/admin.php?page=contact_form.php' => 'What to use?' => change the lines from wp-mail to mail and vice versa.
+2. Email messages can be marked as spam on the server. Please choose another email instead of the admin's one ('Use this email:' block) - for example, gmail or similar. If the message is sent, it means that email filtering is set on your server. Please contact your hosting provider.
+3. Perhaps email sending is not set. You should install an extra plugin called [SMTP by BestWebSoft](https://bestwebsoft.com/products/wordpress/plugins/smtp/) and configure it. Afterwards you should open the "Send A Test Email" tab on the plugin settings page, check an option "Display log", send a test email and you will see if the plugin logs have errors.
+
+Note: If the Contact Form sends letters, but you don't receive them, you can install our plugin Contact Form to DB in order not to lose the sent letters for the time the problem is being solved.
+
+***
+Additional info:
+[How to Use Contact Form - Step-by-step Instruction](https://bestwebsoft.com/documentation/contact-form/contact-form-user-guide/)
+***
+
+Submit a support request if the problem still remains. Please include the following information when contacting support:
+1. URL of the page where Contact Form is located (make sure that the plugin is activated and the form is displayed on the page).
+2. Log generated by the SMTP plugin after sending the test message.
+[Submit a request](https://support.bestwebsoft.com/hc/en-us/requests/new)
+
+= Why the contact form is displayed in one column, if I've chosen two columns displaying on the plugin settings page? =
+
+This happens when there is not enough the minimum width of the parent block where the contact form is located.
+
+= Is it possible to create two contact forms using Contact Form? =
+
+Install and activate [Contact Form Multi](http://bestwebsoft.com/products/wordpress/plugins/contact-form-multi/?k=34543c152eff369d529e9b4da85985a9) in order to add unlimited number of forms to your Wordpress website.
+
+= I have some problems with the plugin's work. What Information should I provide to receive proper support? =
+
+Please make sure that the problem hasn't been discussed yet on our forum (<https://support.bestwebsoft.com>). If no, please provide the following data along with your problem's description:
+
+1. the link to the page where the problem occurs
+2. the name of the plugin and its version. If you are using a pro version - your order number.
+3. the version of your WordPress installation
+4. copy and paste into the message your system status report. Please read more here: [Instruction on System Status](https://bestwebsoft.com/documentation/admin-panel-issues/system-status/)
 
 == Screenshots ==
 
-1. Contact Form display.
-2. Plugin settings in WordPress admin panel.
-3. Contact Form display with additional fields.
-4. Plugin settings in WordPress admin panel with additional fields.
-5. Widget settings for using shortcode in the sidebar.
+1. Contact Form displaying.
+2. Contact Form displaying with additional fields.
+3. Contact Form displaying with 2 columns.
+4. Contact Form settings page.
+5. Contact Form additional settings page.
+6. Contact Form appearance settings page.
+7. Widget settings for using shortcode in the sidebar.
+8. Add or remove additional fields easily and label any contact form fields you want.
+9. Choose additional information about sender you would like to see.
+10. Enable the file attachement option to get important files from senders via contact form.
+11. Make any of the standard form fields required or not.
+12. Translate your contact form to any language with a simple language customizer.
+13. Receive a copy of the email sent via the contact form.
+14. Divide your contact form fields into columns and change 'Submit' button position.
+15. Re-order contact form fields using drag & drop interface.
+16. Enable the file multiattachment option to get important files from senders via contact form.
 
 == Changelog ==
 
-= V3.26 - 19.11.2012 =
-* NEW : The setting of the required fields was added.
-* NEW : Persian language file is added to the plugin.
-* Update : The email address validation was changed.
+= V4.4.1 - 19.11.2026 =
+* Bugfix : Fixed Security Notice with Send copy option.
 
-= V3.25 - 22.10.2012 =
-* NEW : Added phone number as additiional form field.
-* NEW : Serbian language file is added to the plugin.
+= V4.4.0 - 16.11.2026 =
+* Update : All functionality was updated for WordPress 7.1.4.
+* Bugfix : Fixed unauthenticated deletion of existing media files.
 
-= V3.24 - 12.08.2012 =
-* NEW : Czech and Romanian language files are added to the plugin.
+= V4.3.9 - 16.05.2026 =
+* Update : All functionality was updated for WordPress 7.0.
+* NEW : Block Non-Latin Characters functionality has been added.
 
-= V3.23 - 03.08.2012 =
-* Bugfix : Cross Site Request Forgery bug was fixed.
+= V4.3.7 - 19.03.2026 =
+* Update : All functionality was updated for WordPress 6.9.1.
+* NEW : Display in popup has been added.
+* PRO : Popup animation and display popup on scroll has been added.
 
-= V3.22 - 24.07.2012 =
-* NEW : Japanese language file is added to the plugin.
-* Bugfix : Cross Site Request Forgery bug was fixed. 
+= V4.3.6 - 25.12.2025 =
+* Update : All functionality was updated for WordPress 6.9.
+* NEW : E-sign field has been added.
 
-= V3.21 - 10.07.2012 =
-* NEW : Hebrew language file is added to the plugin.
-* Update : We updated French language file.
-* Update : We updated all functionality for wordpress 3.4.1.
-* Update : In the email in the field  Date/Time used correct time zone - instead of UTC we use local settings which are setup on the page  Settings -> General.
+= V4.3.5 - 14.11.2025 =
+* Bugfix : HTML issue in the letters has been fixed.
 
-= V3.20 - 27.06.2012 =
-* NEW : Added ability to select action after the send mail - Display text or Redirect to page.
-* Update : We updated all functionality for wordpress 3.4.
+= V4.3.4 - 02.09.2025 =
+* Update : All functionality was updated for WordPress 6.8.2.
+* NEW : Send test email functionality has been added.
+* NEW : The Gutenberg block has been added.
+* PRO : Honeypot field has been added.
 
-= V3.19 - 19.06.2012 =
-* Bugfix : The bug of email address validation in admin section was fixed.
+= V4.3.3 - 23.04.2025 =
+* Update : All functionality was updated for WordPress 6.8.
+* NEW : New dropdown field has been added.
 
-= V3.18 - 18.06.2012 =
-* NEW : Arabic and Hindi language files is added.
-* NEW : Added ability to display or hide explanations after Attachment block.
+= V4.3.2 - 18.09.2024 =
+* Update : All functionality was updated for WordPress 6.6.
+* Update : Notice for settigns check has been added.
 
-= V3.17 - 12.04.2012 =
-* NEW : Danish and Greek language files is added.
-* NEW : Added ability to send mail using the functional: wordpress wp_mail function or php mail function.
+= V4.3.1 - 15.07.2024 =
+* Update : All functionality was updated for WordPress 6.5.
+* Bugfix : Fixed validation for all fields.
+* Bugfix : Fixed Limit Attemps plugin compatibility.
+* Update : BWS Panel section was updated.
 
-= V3.16 - 26.03.2012 =
-* Bugfix : The form output code is validated. 
+= V4.2.9 - 07.03.2024 =
+* Update : All functionality was updated for WordPress 6.4.3.
+* Bugfix : Fixed validation for all fields.
+* Update : BWS Panel section was updated.
 
-= V3.15 - 22.03.2012 =
-* New : The feature to setup the displaying of the additional information fields in the email was implemented (Sent from (ip address), Date/Time, Coming from (referer), Using (user agent)).
-* Bugfix : The bug of attribute action on element form was fixed.
+= V4.2.7 - 27.12.2023 =
+* Update : All functionality was updated for WordPress 6.4.2.
+* NEW : Ability to add a character limit for message text in a form.
+* Bugfix : Fixed validation for the text field.
+* Update : BWS Panel section was updated.
 
-= V3.14 - 20.03.2012 =
-* NEW : Added ability to change FROM fields.
+= V4.2.6 - 10.09.2023 =
+* Update : BWS Panel section was updated.
+* Update : All functionality was updated for WordPress 6.3.1.
+* Bugfix : Bug with pattern for phone field has been fixed.
 
-= V3.13 - 14.03.2012 =
-* Change : French language file is changed.
+= V4.2.5 - 28.06.2022 =
+* Update : BWS Panel section was updated.
+* Update : All functionality was updated for WordPress 6.2.
+* Bugfix : Email label on the form field saving has been fixed.
+* PRO : An ability to edit submit button has been added.
 
-= V3.12 - 12.03.2012 =
-* NEW : Added ability to upload wav and mp3 files.
+= V4.2.4 - 28.09.2021 =
+* Update : BWS Panel section was updated.
+* Update : All functionality was updated for WordPress 5.8.1.
+* NEW : Ability to add several addresses for receiving messages.
+* NEW : Compatibility with reCapthcha Plus plugin has been added.
 
-= V3.11 - 12.03.2012 =
-* NEW : French language file is added to the plugin.
-* NEW : Added ability to use the contact form shortcode as widget in the sidebars.
-* Change : The change was done to an email sending functionality – now it is using wordpress functionality only.
+= V4.2.3 - 24.05.2021 =
+* Update : All functionality was updated for WordPress 5.7.2.
+* Bugfix : Bug with a session_start() function call has been fixed.
 
-= V3.10 - 02.03.2012 =
-* NEW : Bulgarian language file is added to the plugin.
+= V4.2.2 - 28.01.2021 =
+* Update : All functionality was updated for WordPress 5.6.
+* Update : The plugin settings page has been updated.
+* Update : Catalan language file is updated.
+* Update : BWS Panel section was updated.
+* PRO : Ability to add Google Analytics Measurement ID for tracking form submission.
+* PRO : Phone number mask has been added.
 
-= V3.09 - 24.02.2012 =
-* NEW : Spanish language file is added to the plugin.
-* Change : Code which includes styles and scripts is added to the plugin for correct SSL verification.
-* Bugfix : The bug of email address validation in admin section was fixed.
+= V4.2.1 - 31.08.2020 =
+* NEW : Additional button to go to the Contact Form to DB plugin has been added.
+* Bugfix : Bug with incorrect titles in Auto Response has been fixed.
+* Update : All functionality for WordPress 5.5 has been updated.
 
-= V3.08 - 17.02.2012 =
-* NEW : Spanish language file is added to the plugin.
+= V4.2.0 - 15.07.2020 =
+* NEW : Compatibility with Limit Attempts plugin has been added.
+* Update : BWS panel section was updated.
 
-= V3.07 - 17.02.2012 =
-* NEW : Norwegian language file is added to the plugin.
-* NEW : Polish language file is added to the plugin.
+= V4.1.9 - 03.06.2020 =
+* Bugfix : We fixed the bug with Multi Attachment.
+* Bugfix : We fixed the bug with Captcha by BestWebSoft.
+* Bugfix : We fixed the bug with submit button on rtl sites.
+* Update : All functionality was updated for WordPress 5.4.1.
+* Update : BWS Panel section was updated.
 
-= V3.06 - 07.02.2012 =
-* NEW : Dutch language file is added to the plugin.
+= V4.1.8 - 15.10.2019 =
+* Bugfix : Timeout update error was fixed.
 
-= V3.05 - 09.01.2012 =
-* Bugfix : The bug of sending emails to admin user even if a different user is specified when setting plugin to "use email of wordpress user" was fixed.
-* Bugfix : The bug of sending a blank attachment field of the form was fixed.
+= V4.1.7 - 07.10.2019 =
+* Update : The compatibility with WordPress version 5.2.3 was updated.
+* PRO : An ability to create custom fields has been added.
+* PRO : An ability to deactivate default fields has been added.
 
-= V3.04 - 05.01.2012 =
-* NEW : Brazilian Portuguese and Turkish language files were added to the plugin.
+= V4.1.6 - 04.09.2019 =
+* Update: The deactivation feedback has been changed. Misleading buttons have been removed.
 
-= V3.03 - 04.01.2012 =
-* NEW : German language files are added to the plugin.
-* Bugfix : The bug related to resending of an email after the page is updated was fixed.
+= V4.1.5 - 09.04.2019 =
+* Bugfix : The ability to translate GDPR Compliance has been fixed.
 
-= V3.02 - 02.01.2012 =
-* NEW : Italian language files were added to the plugin.
-* NEW : A possibility to change a label when the fields of the form are displayed.
-* Changed : Display of the files types names that user can attach to an mail.
+= V4.1.4 - 26.03.2019 =
+* NEW : The ability to attach multiple files has been added.
 
-= V3.01 - 28.12.2011 =
-* NEW : 'Attachment' and 'Send me a copy' blocks were added to the contact form. 
-* NEW : Language files are added to the plugin.
+= V4.1.3 - 06.02.2019 =
+* Bugfix : The bug with wp-options call has need fixed.
 
-= V2.08 - 12.11.2011 =
-* Slashes bug in email is fixed and server info is added to email.
+= V4.1.2 - 26.02.2019 =
+* Update : The plugin settings page has been changed.
 
-= V2.07 - 10.11.2011 =
-* The bug of complex form validation when captcha is not used in the contact form is fixed. Please upgrade immediately.
+= V4.1.1 - 11.12.2018 =
+* Update : The compatibility with WordPress version 5.0 was updated.
 
-= V2.06 - 16.09.2011 =
-* The bug of complex email validation when filling in the contact form is fixed.
+= V4.1.0 - 21.05.2018 =
+* NEW : GDPR Compliance has been added.
 
-= V2.05 - 23.08.2011 =
-* BWS Plugin's menu section was fixed and right now it is consisted of 3 parts: activated, installed and recommended plugins. 
- The bug of positioning in admin menu is fixed. Translation omissions are corrected. Now there is a link where it is possible to see the site where email comes from.
+= V4.0.9 - 09.02.2018 =
+* Update : Czech language file has been updated.
+* Bugfix : The compatibility issue with Contact Form Multi plugin has been fixed.
 
-= V2.04 - 14.07.2011 =
-* BWS Plugin's menu section was fixed and right now it is consisted of 2 parts: installed and recommended plugins. Icons displaying is fixed.
+= V4.0.8 - 04.12.2017 =
+* Bugfix : The compatibility issue with Google Captcha (reCAPTCHA) plugin has been fixed.
+* Bugfix : The compatibility issue with Captcha plugin has been fixed.
+* NEW : The Indonesian language file has been added.
 
-= V2.03 - 13.07.2011 =
-* The bug of using custom email is fixed in this version. Please upgrade the plugin immediately. Thank you
+= V4.0.7 - 04.07.2017 =
+* Bugfix : The compatibility issue with Google Captcha (reCAPTCHA) plugin was fixed.
+* Bugfix : The bug with Email field displaying in Appearance tab was fixed.
+* NEW : The ability to change width for contact form fields has been added.
+* Update : French language file is updated.
 
-= V2.02 =
-* The bug with the link to the settings page is fixed in this version. Please upgrade the plugin immediately. 
+= V4.0.6 - 14.04.2017 =
+* Bugfix : Multiple Cross-Site Scripting (XSS) vulnerability was fixed.
+* Update : The French language file is updated.
 
-= V2.01 =
-* Usability at the settings page of the plugin was improved.
+= V4.0.5 - 03.03.2017 =
+* Bugfix : The bug with selecting language via BWS Shortcode button was fixed.
+* Bugfix : The bug with enabling/disabling Captcha on the plugin additional settings page was fixed.
+* Bugfix : The bug with re-ordering Captcha on the plugin appearance settings page was fixed.
+* Bugfix : The bug with customizing form on the plugin appearance settings page was fixed.
+* Update : BWS Panel section was updated.
 
-= V1.03 =
-* Contact form email address bug is fixed.
+= V4.0.4 - 15.12.2016 =
+* Update : BWS Panel section was updated.
+* Update : The French language file is updated.
 
-= V1.02 =
-* "Thanks" message display bug is fixed. Radio buttons automatic switching is added (for the settings page) after setting mouse cursor (clicking) at a text field.
+= V4.0.3 - 29.09.2016 =
+* Update : The shortcode [contact_form] has been deprecated.
+* Update : The French language file is updated.
 
-= V1.01 =
-* Contact form positioning bug is fixed.
+= V4.0.2 - 15.08.2016 =
+* Bugfix : XSS vulnerability was removed.
+* Bugfix : The bug with displaying google captcha has been fixed.
 
-= V1.00 =
-* Ability to add Contact Form into a post. Ability to adjust displaying of the form via shortcode is added.
+= V2.1.4 - 19.07.2016 =
+* Update : An ability to enable/disable Captcha, Google Captcha, Subscribe checkbox and an ability to save email to the database for each multi forms (if Contact Form Multi by Bestwebsoft is activated).
+* Update : Color picker script was replaced.
+
+= V2.1.3 - 27.06.2016 =
+* NEW : The ability to add custom styles to frontend of your site has been added.
+* Update : The Spanish language file is updated.
+* Update : The French language file is updated.
+
+= V2.1.2 - 27.04.2016 =
+* Bugfix : The bug with adding options to the database was fixed.
+
+= V2.1.1 - 25.04.2016 =
+* NEW : Compatibility with plugin Subscriber.
+* NEW : The Danish language file is added.
+
+= V2.1.0 - 08.01.2016 =
+* NEW : The Czech language file is added.
+* Update : The French language file is updated.
+
+= V2.0.9 - 04.12.2015 =
+* Bugfix : The bug with sorting on mobile devices was fixed.
+* Bugfix : XSS vulnerability was removed.
+* Bugfix : The bug with plugin menu duplicating was fixed.
+* Update : The French language file is updated.
+
+= V2.0.8 - 16.11.2015 =
+* Bugfix : Bug with the options saving on the settings page (appearance tab) was fixed.
+
+= V2.0.7 - 05.11.2015 =
+* NEW : An ability to sort contact form fields was added.
+* NEW : An ability to displaying contact form in 2 columns.
+* NEW : An ability to change the contact form alignment.
+* NEW : An ability to change labels position in the contact form.
+* NEW : An ability to change labels align in the contact form.
+* NEW : A button for contact form shortcode inserting to the content was added.
+* NEW : The Dutch language file is added.
+* Update : Textdomain was changed.
+* Update : The method of the URL obtaining in the attribute "action" of the contact form has been changed.
+* Update : The French language file is updated.
+* Bugfix : Vulnerabilities with `$path_of_upload_file` and `$form_action` was fixed.
+
+= V2.0.6 - 05.08.2015 =
+* New : We've made it possible to make Department field required.
+* New : Ability to restore settings to defaults.
+* Bugfix : We fixed syntax error.
+* Update : We updated all functionality for wordpress 4.2.4.
+
+= V2.0.5 - 03.07.2015 =
+* Update : We fixed the url after the form is submitted.
+* Update : We fixed display form for rtl.
+
+= V2.0.4 - 03.06.2015 =
+* Update : We fixed 'Send me a copy' email with the attachment.
+* Update : We fixed error of a visual display of the settings page.
+
+= V2.0.3 - 13.05.2015 =
+* Update : We updated all functionality for wordpress 4.2.2.
+
+= V2.0.2 - 04.05.2015 =
+* Update : We updated all functionality for wordpress 4.2.1.
+* Update : The French language file is updated.
+
+= V2.0.1 - 26.03.2015 =
+* Bugfix : Error with option name when Contact Form Multi plugin is activated was fixed.
+* Update : Plugin performance was improved.
+* Update : BWS Panel section was updated.
+
+= V1.43 - 19.02.2015 =
+* Bugfix : Bug with Contact Form impacting 'From name' headers in messages sent by other plugins was fixed.
+* Update : 'Additional options' block was moved to a new tab, which is now named 'Additional settings'.
+* Update : 'Extra settings' tab name was changed to 'Appearance'.
+* Update : We updated all functionality for wordpress 4.1.1.
+* NEW : The Greek language file is added.
+
+= V1.42 - 26.12.2014 =
+* Bugfix : We fixed the bug with attachment.
+* Update : The Estonian and Japanese language files are updated.
+
+= V1.41 - 03.12.2014 =
+* NEW : We added functionality for displaying two or more contact forms on a single page.
+* Update : We changed the layout of Contact Form from fixed to responsive.
+* Update : The French language file is updated.
+
+= V1.40 - 21.10.2014 =
+* Bugfix : We fixed the bug with network activation.
+* Bugfix : We fixed the bug with close banner button.
+* Update : The Russian, Slovak and Ukrainian language files are updated.
+* NEW : The Norwegian language file is added.
+
+= V1.39 - 27.08.2014 =
+* Bugfix : Bug with saving email addresses with long domain part was fixed.
+
+= V1.38 - 22.08.2014 =
+* Bugfix : Bug with saving options during the first installation was fixed.
+
+= V1.37 - 21.08.2014 =
+* Bugfix : Bug with saving several email addresses was fixed.
+
+= V1.36 - 20.08.2014 =
+* Bugfix : Bug with saving redirection link was fixed.
+
+= V1.35 - 13.08.2014 =
+* Update : We updated all functionality for wordpress 4.0-beta3.
+* Bugfix : Security Exploit was fixed.
+
+= V1.34 - 08.08.2014 =
+* Bugfix : The bug with not supported MIME type error was fixed.
+
+= V1.33 - 01.08.2014 =
+* NEW : Auto Response is added.
+
+= V1.32 - 21.07.2014 =
+* NEW : Ability to substitute "name" and "email" fields with User's data for logged-in users, as well as to hide and make these data disabled for editing.
+* Update : The French language file is updated.
+* Update : The Spanish language file is updated.
+
+= V1.31 - 17.07.2014 =
+* Update : We updated all functionality for Email Queue plugin.
+
+= V1.30 - 08.07.2014 =
+* Bugfix : The bug related to overwriting of the attachments with the same names was fixed.
+* NEW : We added ability to use the changed names of the fields of the contact form in the sent letter.
+
+= V1.29 - 26.06.2014 =
+* NEW : We added location selectbox.
+
+= V1.28 - 28.05.2014 =
+* Bugfix : We fixed the bugs with Contact Form Multi plugin.
+
+= V1.27 - 20.05.2014 =
+* NEW : The Spanish language file is added.
+* Bugfix : We fixed the bug of loading the user's list ( We have limited the list "The user's email address" on the settings page to the lowest role - author ).
+
+= V1.26 - 09.05.2014 =
+* Update : We updated all functionality for wordpress 3.9.1.
+* Update : The French language file is updated.
+
+= V1.25 - 17.04.2014 =
+* Update : We updated all functionality for wordpress 3.9.
+* NEW : Compatibility with plugin Contact Form Multi Pro.
+* Update : The Ukrainian language file is updated.
+
+= V1.24 - 08.04.2014 =
+* NEW : The Afrikaans language file is added.
+* Bugfix : We fixed the bug of the user's list on multisite.
+
+= V1.23 - 24.03.2014 =
+* NEW : Compatibility with plugin Contact Form Multi.
+* NEW : 'xlsx' mime-type is added.
+* NEW : Added transition to the contact form after submitting.
+
+= V1.22 - 10.03.2014 =
+* Budfix : Plugin optimization is done.
+* Update : The French language file is updated.
+* Bugfix : We fixed the bug of duplicate MIME-Version.
+
+= V1.21 - 20.02.2014 =
+* NEW : The Estonian and German language file are added.
+* NEW : Setting of choice for the form's action URL ($_SERVER['HTTP_HOST'] or $_SERVER['SERVER_NAME']).
+
+= V1.20 - 31.01.2014 =
+* Update : We updated all functionality for wordpress 3.8.1.
+* NEW : The Turkish and Vietnamese language file are added.
+
+= V1.19 - 14.01.2014 =
+* Update : BWS Panel section is updated.
+* NEW : The department is added in email.
+* Update : The French language file is updated.
+* NEW : The Chinese language file is added.
+
+= V1.18 - 17.12.2013 =
+* Update : We updated all functionality for wordpress 3.8.
+* Update : We changed capability to 'manage_options' for the plugins settings pages.
+
+= V1.17 - 04.12.2013 =
+* NEW : Ability to reorder elements in the department's list.
+* NEW : Ability to send email in plain format.
+* Update : The Ukrainian language file is updated.
+
+= V1.16 - 26.11.2013 =
+* Bugfix : We fixed the bug related to warning while saving settings.
+* NEW : Ability to hide, make disabled or define subject and message fields.
+* NEW : Ability to not use name field.
+* NEW : We added mime types for .aar and .sce files.
+
+= V1.15 - 19.11.2013 =
+* Update : The French language file is updated.
+* NEW : Add checking license key in the plugin settings page.
+* NEW : Add Privacy checkbox (Required checkbox for submitting the form).
+* NEW : Add Optional checkbox (Optional checkbox, the results of which will be displayed in email).
+* Bugfix : We fixed the bug related to use html-special chars.
+
+= V1.14 - 4.11.2013 =
+* NEW : Add checking installed wordpress version.
+* Update : Activation of radio button or checkbox by clicking on its label.
+* Update : We updated all functionality for wordpress 3.7.1.
+
+= V1.13 - 25.10.2013 =
+* NEW : Add option for saving emails into the DataBase.
+* Bugfix : File format according JavaScript and CSS Coding Standards.
+* Update : We updated all functionality for wordpress 3.7.
+
+= V1.12 - 23.10.2013 =
+* NEW : Compatibility with plugin Contact Form To DB.
+
+= V1.11 - 11.10.2013 =
+* NEW : Ability to change required symbol (asterisk).
+
+= V1.10 - 01.10.2013 =
+* Update : The Brazilian Portuguese language file is updated.
+* NEW : Ability to use the name of the user who fills the form in the field 'From'.
+
+= V1.09 - 25.09.2013 =
+* Update : The and French language file is updated.
+* Update : We updated all functionality for wordpress 3.6.1.
+* NEW : Ability to add SelectBox to the contact form with the title Department, where the message will arrive.
+
+= V1.08 - 13.09.2013 =
+* Bugfix : We fixed the bug related to manage languages on the plugin settings page.
+* Update : The Ukrainian language file is updated.
+
+= V1.07 - 30.08.2013 =
+* Update : Function for displaying BWS Panel section placed in a separate file and has own language files.
+* Update : Compatibility test with 20 most popular WordPress plugins.
+* Bugfix : We fixed the bug of the wrong message tooltip.
+* NEW : Compatibility with Captcha Pro.
+* NEW : Ability to add field "Reply-to" with user email to the email header.
+
+= V1.06 - 20.08.2013 =
+* Bugfix : We fixed the bug related to 'docx' mime type.
+* Update : We changed plugin settings page displaying.
+* NEW : Added an ability to delete an attachment file from the server after the email is sent.
+* NEW : The Slovak language file is added.
+* Update : The French language file is updated.
+* Update : The Japanese language file is updated.
+* Bugfix : We fixed the bug related to XSS attack.
+
+= V1.05 - 05.08.2013 =
+* Update : We updated all functionality for wordpress 3.6
+* Bugfix : We fixed the email validation bug.
+* Update : We removed displaying of additional info in the copy of email to the sender.
+
+= V1.04 - 30.07.2013 =
+* NEW : Added an ability to use diffrent shortcodes.
+* Update : The Swedish language file is updated.
+* Update : The Brazilian Portuguese language file is updated.
+
+= V1.03 - 24.07.2013 =
+* Bugfix : We fixed the displaying bug.
+
+= V1.02 - 23.07.2013 =
+* NEW : The setting of displaying Captcha is added.
+* NEW : Added an ability to view and send system information by mail.
+* Update : We updated all functionality for wordpress 3.5.2
+* NEW : The Catalan language file is added.
+* Update : The French language file is updated.
+
+= V1.01 - 25.06.2013 =
+* NEW : The Finnish language file is added to the plugin.
+
+= V1.0 - 24.06.2013 =
+* NEW : You can change the Contact Form CSS
+* NEW : You can add a placeholder
+* NEW : You can add tooltips for each field
+* NEW : You can use JavaScript for the form validation with highlighting option
 
 == Upgrade Notice ==
+
+= V4.4.1 =
+* Fixed Security vulnerability with Send copy option.
+
+= V4.4.0 =
+* The compatibility with new WordPress version updated.
+* Bugs fixed.
+
+= V4.3.9 =
+* The compatibility with new WordPress version updated.
+* New features added.
+
+= V4.3.7 =
+* The compatibility with new WordPress version updated.
+* New features added.
+* Bugs fixed.
+
+= V4.3.6 =
+* The compatibility with new WordPress version updated.
+* New features added.
+
+= V4.3.5 =
+* Bugs fixed.
+
+= V4.3.4 =
+* The compatibility with new WordPress version updated.
+* New features added.
+
+= V4.3.3 =
+* The compatibility with new WordPress version updated.
+* New features added.
+
+= V4.3.2 =
+* Plugin optimization completed.
+* The compatibility with new WordPress version updated.
+
+= V4.3.1 =
+* The compatibility with new WordPress version updated.
+* Plugin optimization completed.
+* Bugs fixed.
+
+= V4.2.9 =
+* The compatibility with new WordPress version updated.
+* Plugin optimization completed.
+* Bugs fixed.
+
+= V4.2.7 =
+* The compatibility with new WordPress version updated.
+* Plugin optimization completed.
+* New features added.
+* Bugs fixed.
+
+= V4.2.6 =
+* The compatibility with new WordPress version updated.
+* Plugin optimization completed.
+* Bugs fixed.
+
+= V4.2.5 =
+* The compatibility with new WordPress version updated.
+* New features added.
+* Plugin optimization completed.
+* Bugs fixed.
+
+= V4.2.4 =
+* New features added.
+* The compatibility with new WordPress version updated.
+
+= V4.2.3 =
+* The compatibility with new WordPress version updated.
+* Bugs fixed.
+
+= V4.2.2 =
+* The compatibility with new WordPress version updated.
+* New features added.
+* Plugin optimization completed.
+* Languages updated.
+
+= V4.2.1 =
+* Bugs fixed.
+* The compatibility with new WordPress version updated.
+
+= V4.2.0 =
+* New features added.
+
+= V4.1.9 =
+* The compatibility with new WordPress version updated.
+
+= V4.1.8 =
+* Bugs fixed.
+
+= V4.1.7 =
+* Bugs fixed.
+* New features added.
+
+= V4.1.6 =
+* Usability improved
+
+= V4.1.5 =
+* Bugs fixed.
+
+= V4.1.4 =
+* New features added.
+
+= V4.1.3 =
+* Bugs fixed.
+
+= V4.1.2 =
+* Appearance improved.
+
+= V4.1.1 =
+* Bugs fixed.
+
+= V4.1.0 =
+* Functionality improved.
+
+= V4.0.9 =
+* Languages updated.
+* Bugs fixed.
+
+= V4.0.8 =
+* Bugs fixed.
+* Languages updated.
+
+= V4.0.7 =
+* Bugs fixed.
+* New features added.
+* Languages updated.
+
+= V4.0.6 =
+* Bugs fixed.
+
+= V4.0.5 =
+* Bugs fixed.
+* Appearance improved.
+
+= V4.0.4 =
+* Plugin optimization completed.
+
+= V4.0.3 =
+* Plugin optimization completed.
+
+= V4.0.3 =
+* Functionality improved.
+
+= V4.0.2 =
+* Bugs fixed.
+
+= V4.0.1 =
+* Functionality improved.
+
+= V4.0.0 =
+The ability to add custom styles to frontend of your site has been added. The Spanish language file is updated. The French language file is updated.
+
+= V3.99 =
+The bug with adding options to the database was fixed.
+
+= V3.98 =
+Compatibility with plugin Subscriber. The Danish language file is added.
+
+= V3.97 =
+The styles for reCaptcha were updated. The Czech language file is added. The French language file is updated.
+
+= V3.96 =
+The bug with sorting on mobile devices was fixed. XSS vulnerability was removed. The bug with plugin menu duplicating was fixed. The French language file is updated.
+
+= V3.95 =
+An ability to sort contact form fields was added. An ability to displaying contact form in 2 columns. A button for contact form shortcode inserting to the content was added. The Dutch language file is added. The method of the URL obtaining in the attribute "action" of the contact form has been changed. The French language file is updated. Vulnerabilities with `$path_of_upload_file` and `$form_action` was fixed.
+
+= V3.94 =
+We updated all functionality for wordpress 4.3. Text Domain was changed.
+
+= V3.93 =
+Ability to restore settings to defaults. We fixed syntax error. We updated all functionality for wordpress 4.2.4.
+
+= V3.92 =
+We fixed the url after the form is submitted. We fixed display form for rtl.
+
+= V3.91 =
+We fixed error of a visual display of the settings page. We fixed 'Send me a copy' email with the attachment.
+
+= V3.90 =
+We updated all functionality for wordpress 4.2.1. The French language file is updated.
+
+= V3.89 =
+Bug with undefined function on plugin's settings page was fixed.
+
+= V3.88 =
+Bugs with syntax error and undefined function were fixed.
+
+= V3.87 =
+Error with option name when Contact Form Multi plugin is activated was fixed. Plugin performance was improved. BWS Panel section was updated. The French language file is updated.
+
+= V3.86 =
+Bug with Contact Form impacting 'From name' headers in messages sent by other plugins was fixed. 'Additional options' block was moved to a new tab, which is now named 'Additional settings'. 'Extra settings' tab name was changed to 'Appearance'. The Greek language file is added.
+
+= V3.85 =
+We added functionality for displaying two or more contact forms on a single page. We changed the layout of Contact Form from fixed to responsive. The French language file is updated. The Japanese language file is updated. The Estonian language file is updated.
+
+= V3.84 =
+The Norwegian and Russian language files are updated. We fixed the bug with saving 'The $_SERVER variable that is used to build a URL of the form'. We fixed the bug with network activation.
+
+= V3.83 =
+The Slovak language file is updated.
+
+= V3.82 =
+Security Exploit was fixed. The French language file is updated.
+
+= V3.81 =
+We updated all functionality for Email Queue plugin.
+
+= V3.80 =
+The bug related to overwriting of the attachments with the same names was fixed.
+We added ability to use the changed names of the fields of the contact form in the sent letter.
+
+= V3.79 =
+We fixed the bug with getting default settings. We fixed the bug with plugin Contact Form Multi.
+
+= V3.78 =
+We updated all functionality for wordpress 3.9.1. The French language file is updated. The Spanish language file is added. We fixed the bug of loading the user's list ( We have limited the list "The user's email address" on the settings page to the lowest role - author ).
+
+= V3.77 =
+We updated all functionality for wordpress 3.9. We fixed the bug of db table creation. The Ukrainian language file is updated. Screenshots are updated.
+
+= V3.76 =
+We updated all functionality for wordpress 3.8.2.
+
+= V3.75 =
+The Afrikaans language file is added. We fixed the bug of the user's list on multisite.
+
+= V3.74 =
+Compatibility with plugin Contact Form Multi. 'xlsx' mime-type is added. Added transition to the contact form after submitting.
+
+= V3.73 =
+Plugin optimization is done. The French language file is updated. We fixed the bug of duplicate MIME-Version.
+
+= V3.72 =
+The Estonian and German language file are added. Setting of choice for the form's action URL ($_SERVER['HTTP_HOST'] or $_SERVER['SERVER_NAME']).
+
+= V3.71 =
+We updated all functionality for wordpress 3.8.1. The Turkish and Vietnamese language file are added.
+
+= V3.70 =
+BWS Panel section was updated.
+
+= V3.69 =
+The French language file is updated. The Chinese language file is added.
+
+= V3.68 =
+We updated all functionality for wordpress 3.8. We changed capability to 'manage_options' for the plugins settings pages.
+
+= V3.67 =
+Ability to send email in plain format. A notice when changing settings on the plugin's settings page was added. The Ukrainian language file is updated. Screenshots are updated.
+
+= V3.66 =
+Ability to not use name field. We added mime types for .aar and .sce files.
+
+= V3.65 =
+We fixed the bug related to use html-special chars. BWS Panel section is updated.
+
+= V3.64 =
+Ability to change tips below the Attachment block. Ability to change required symbol (asterisk).
+
+= V3.63 =
+The French language file is updated. Add hide-button for the settings page
+
+= V3.62 =
+Add checking installed wordpress version. Activation of radio button or checkbox by clicking on its label. We updated all functionality for wordpress 3.7.1.
+
+= V3.61 =
+Add option for saving emails into the DataBase. File format according JavaScript and CSS Coding Standards. We updated all functionality for wordpress 3.7.
+
+= V3.60 =
+Compatibility with plugin Contact Form To DB. We fixed the bug of uploading attachment in multisite.
+
+= V3.59 =
+Ability to not display asterisk near required fields.
+
+= V3.58 =
+The Brazilian Portuguese language file is updated. Ability to use the name of the user who fills the form in the field 'From'.
+
+= V3.57 =
+The French language file is updated. We updated all functionality for wordpress 3.6.1.
+
+= V3.56 =
+We fixed the bug related to manage languages on the plugin settings page. The Ukrainian language file is updated.
+
+= V3.55 =
+Compatibility with Captcha Pro.
+
+= V3.54 =
+Function for displaying BWS Panel section placed in a separate file and has own language files. Compatibility test with 20 most popular WordPress plugins.
+
+= V3.53 =
+We fixed the bug related to 'docx' mime type. We changed plugin settings page displaying. Added an ability to delete an attachment file from the server after the email is sent. The Slovak language file is added. The French language file is updated.
+
+= V3.52 =
+The Japanese language file is updated. We fixed the bug related to XSS attack.
+
+= V3.51 =
+The Brazilian Portuguese language file is updated. We updated all functionality for wordpress 3.6. We fixed the email validation bug. We removed displaying of additional info in the copy of email to the sender.
+
+= V3.50 =
+Added an ability to use diffrent shortcodes. The Swedish language file is updated. The Brazilian Portuguese language file is updated.
+
+= V3.49 =
+Added an ability to view and send system information by mail.
+
+= V3.48 =
+The Catalan language file is added. The French language file is updated. We updated all functionality for wordpress 3.5.2.
+
+= V3.47 =
+The setting of displaying Captcha is added. The French language file is updated.
+
+= V3.46 =
+The Finnish language file is added to the plugin. We fixed the bug of display additional info in the email when email has an attachment. Added html blocks.
+
+= V3.45 =
+The error related to use function 'get_userdatabylogin' instead 'get_user_by('login')' is fixed. BWS Panel section is updated. We updated the Italian, the French and the Brazilian Portuguese language files in the plugin.
+
+= V3.44 =
+Added email adress as additional form field. We fixed the bug of adding an attachment.
+
+= V3.43 =
+We updated the English text in the plugin file. We fixed the bug of displaying phone error messages when a phone number field is not display.
+
+= V3.42 =
+The Serbian language file was updated. The bug after clicking submit, when site uses a custom port, was fixed.
+
+= V3.41 =
+Added ability to change a label 'Send me a copy'. The bug of changing the message 'Action after email is sent' was fixed.
+
+= V3.40 =
+Hungarian language file was added to the plugin. The bug of displaying error messages was fixed.
+
+= V3.39 =
+Ukrainian language file was added to the plugin.
+
+= V3.38 =
+We added HTML tag for the text, that is displaying after email is sent.
+
+= V3.37 =
+Belarusian language file was added to the plugin.
+
+= V3.36 =
+European Portuguese language file was updated.
+
+= V3.35 =
+The error related to the cross-site scripting vulnerabilities was fixed.
+
+= V3.34 =
+We changed the English text in the plugin file and all language files were updated.
+
+= V3.33 =
+Dutch language file was updated.
+
+= V3.32 =
+Bugs in admin menu were fixed. We updated all functionality for wordpress 3.5.1.
+
+= V3.31 =
+Swedish language file was updated.
+
+= V3.30 =
+The error related to extra "rn" in the user email address when using WP_mail and in the Name field when using php_mail was fixed. We updated all functionality for wordpress 3.5.
+
+= V3.29 =
+The error related to the empty label on the contact form was fixed.
+
+= V3.28 =
+Galician language file is added to the plugin. Multilanguage labels for fields is added to the plugin. The shortcode structure was changed.
+
+= V3.27 =
+The error related to the saving of the field "Change FROM fields of the contact form" was fixed.
 
 = V3.26 =
 The setting of the required fields was added. Persian language file is added to the plugin. The email address validation was changed.
 
 = V3.25 =
-Added phone number as additiional form field. Serbian language file is added to the plugin.
+Added phone number as additional form field. Serbian language file is added to the plugin.
 
 = V3.24 =
 Czech and Romanian language files are added to the plugin.
@@ -255,7 +1154,7 @@ Czech and Romanian language files are added to the plugin.
 Cross Site Request Forgery bug was fixed.
 
 = V3.22 =
-Japanese language file is added to the plugin. Cross Site Request Forgery bug was fixed. 
+Japanese language file is added to the plugin. Cross Site Request Forgery bug was fixed.
 
 = V3.21 =
 Hebrew language file is added to the plugin. We updated French language file. We updated all functionality for wordpress 3.4.1. In the email in the field  Date/Time used correct time zone - instead of UTC we use local settings which are setup on the page  Settings -> General.
@@ -273,7 +1172,7 @@ Arabic and Hindi language files is added. Added ability to display or hide expla
 Danish and Greek language files is added. Added ability to send mail using the functional: wordpress wp_mail function or php mail function.
 
 = V3.16 =
-The form output code is validated. 
+The form output code is validated.
 
 = V3.15 =
 The feature to setup the displaying of the additional information fields in the email was implemented (Sent from (ip address), Date/Time, Coming from (referer), Using (user agent)). The bug of attribute action on element form was fixed.
@@ -335,7 +1234,7 @@ BWS Plugin's menu section was fixed and right now it is consisted of 3 parts: ac
 = V2.04 =
 BWS Plugin's menu section was fixed and right now it is consisted of 2 parts: installed and recommended plugins. Icons displaying is fixed.
 
-= V2.03 = 
+= V2.03 =
 The bug of using custom email is fixed in this version. Please upgrade the plugin immediately. Thank you
 
 = V2.02 =
